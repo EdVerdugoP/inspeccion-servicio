@@ -700,6 +700,75 @@ select.est{width:auto;font-weight:600;font-size:.82rem;border-radius:var(--radiu
 .imp-cols{display:flex;gap:6px;flex-wrap:wrap}
 
 /* ---------- Impresión ---------- */
+
+/* ---------- Compromisos y no conformidades (ISO 9001 · 10.2) ---------- */
+body{--st-an:var(--mod-solid);--st-pl:var(--imp-solid);--st-im:var(--teal);--st-ve:var(--ink);--st-ce:var(--tol-solid);--st-nu:var(--line-strong)}
+.cpt{display:flex;gap:2px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:thin;margin-bottom:2px}
+.cpt button{background:none;border:0;padding:9px 13px;cursor:pointer;font-family:var(--font-display);font-size:1rem;font-weight:600;color:var(--muted);border-bottom:3px solid transparent;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.cpt button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--teal)}
+.cpt .c{font-family:var(--font-mono);font-size:.72rem;background:var(--surface-2);border-radius:var(--radius-pill);padding:0 6px;color:var(--muted)}
+.cpt .c.r{background:var(--int-bg);color:var(--int-fg)}
+.cpp{display:flex;flex-direction:column;gap:var(--space-4)}
+.pl{display:inline-flex;align-items:center;gap:5px;border-radius:var(--radius-pill);padding:2px 9px;font:600 .82rem/1.3 var(--font-display);letter-spacing:.02em;white-space:nowrap;background:var(--na-bg);color:var(--na-fg)}
+.pl i.dot{width:7px;height:7px;border-radius:50%;background:currentColor;display:inline-block}
+.pl-mod{background:var(--mod-bg);color:var(--mod-fg)}.pl-imp{background:var(--imp-bg);color:var(--imp-fg)}.pl-info{background:var(--info-bg);color:var(--info-fg)}
+.pl-ve{background:var(--surface-2);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line-strong)}.pl-tol{background:var(--tol-bg);color:var(--tol-fg)}.pl-na{background:var(--na-bg);color:var(--na-fg)}
+.tp{display:inline-block;border-radius:var(--radius-xs);padding:1px 7px;font-size:.74rem;font-weight:600;white-space:nowrap;margin-top:4px;background:var(--na-bg);color:var(--na-fg)}
+.tp-int{background:var(--int-bg);color:var(--int-fg)}.tp-imp{background:var(--imp-bg);color:var(--imp-fg)}.tp-mod{background:var(--mod-bg);color:var(--mod-fg)}.tp-info{background:var(--info-bg);color:var(--info-fg)}
+.ncl{display:inline-flex;align-items:center;gap:4px;font:500 .76rem/1.3 var(--font-mono);background:var(--int-bg);color:var(--int-fg);border:0;border-radius:var(--radius-xs);padding:1px 6px;cursor:pointer;white-space:nowrap}
+.ncl:hover{text-decoration:underline}
+.ncl.ok{background:var(--tol-bg);color:var(--tol-fg)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.steps li{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:.8rem;font-weight:600;color:var(--muted);text-align:center;position:relative}
+.steps li span{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--surface);border:2px solid var(--line-strong);font:600 .85rem/1 var(--font-display);color:var(--muted);z-index:1}
+.steps li+li::before{content:"";position:absolute;top:13px;right:50%;width:100%;height:2px;background:var(--line)}
+.steps li.done span{background:var(--tol-solid);border-color:var(--tol-solid);color:#FFFFFF}.steps li.done{color:var(--tol-fg)}.steps li.done+li::before{background:var(--tol-solid)}
+.steps li.cur span{background:var(--teal);border-color:var(--teal);color:var(--on-teal);box-shadow:0 0 0 4px var(--info-bg)}.steps li.cur{color:var(--ink)}
+@media(max-width:560px){.steps li{font-size:.68rem}.steps li span{width:24px;height:24px}.steps li+li::before{top:11px}}
+.anul{background:var(--na-bg);color:var(--na-fg);border-radius:var(--radius-md);padding:8px 12px;font-weight:600;font-size:.92rem;display:flex;gap:8px;align-items:center}
+.iso{font:500 .78rem/1.3 var(--font-mono);color:var(--muted);white-space:nowrap;margin-left:auto}
+.srcb{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:var(--info-bg);color:var(--info-fg);border-radius:var(--radius-md);padding:8px 12px;font-size:.9rem;margin-top:12px}
+.srcb b{color:var(--ink)}
+.mt{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.mt .sgm button[aria-pressed=true]{background:var(--teal);color:var(--on-teal)}
+.why0{display:flex;gap:10px;align-items:baseline;background:var(--surface-2);border-radius:var(--radius-md);padding:10px 14px;margin-bottom:8px}
+.why0 span{font:600 .74rem/1.2 var(--font-display);text-transform:uppercase;letter-spacing:.09em;color:var(--teal-ink);flex:none}.why0 b{font-weight:600;font-size:.95rem;line-height:1.4}
+.why{display:grid;grid-template-columns:30px 1fr;gap:4px 10px;align-items:center;padding:6px 0 6px 14px;border-left:2px solid var(--line);margin-left:14px}
+.why .wn{grid-row:span 2;width:28px;height:28px;border-radius:var(--radius-sm);background:var(--info-bg);color:var(--info-fg);display:grid;place-items:center;font:700 .9rem/1 var(--font-display)}
+.why .wl{font-size:.8rem;font-weight:600;color:var(--muted)}.why input{margin:0!important}
+.ishg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.ishc{border:1px solid var(--line);border-radius:var(--radius-md);background:var(--surface);padding:10px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.ishh{display:flex;gap:7px;align-items:center;font:600 .9rem/1.2 var(--font-display);text-transform:uppercase;letter-spacing:.04em}
+.ishh svg{color:var(--teal-ink)}.ishh .c{margin-left:auto;font:500 .72rem/1.4 var(--font-mono);background:var(--surface-2);border-radius:var(--radius-pill);padding:0 7px;color:var(--muted)}
+.ishi{display:flex;gap:4px;align-items:center}.ishi input{margin:0!important;font-size:.88rem;padding:6px 9px!important}
+.ishi.rt input{border-color:var(--int-solid)!important;border-width:2px!important;font-weight:600}
+.star{border:0;background:none;color:var(--line-strong);cursor:pointer;padding:4px 5px;font-size:15px;border-radius:var(--radius-sm)}.star[aria-pressed=true]{color:var(--int-solid)}.star:hover{color:var(--teal)}
+.ishadd{display:flex;gap:4px}.ishadd input{margin:0!important;font-size:.88rem;padding:6px 9px!important}
+.fishb{margin-top:12px;border:1px solid var(--line);border-radius:var(--radius-md);background:#FFFFFF;overflow-x:auto;padding:6px}
+.fishb svg{display:block;min-width:640px;width:100%;height:auto}
+.cr-box{background:var(--surface-2);border:1px solid var(--int-solid);border-radius:var(--radius-md);padding:12px 14px;margin-top:14px}
+.cr-box label.f{color:var(--int-fg)}
+.sim{display:flex;flex-direction:column;gap:6px;margin:6px 0 8px}
+.sim div{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:.85rem;background:var(--surface-2);border-radius:var(--radius-md);padding:6px 10px}
+.atab td{padding:6px;vertical-align:top}.atab input,.atab select{margin:0!important;font-size:.88rem;padding:6px 8px!important}
+.atab tr.lt td{background:color-mix(in srgb,var(--int-bg) 45%,var(--surface))}.atab tr.old td{color:var(--muted);background:var(--surface-2);font-size:.85rem}
+.tg{display:inline-block;font-size:.74rem;font-weight:600;border-radius:var(--radius-xs);padding:1px 7px;background:var(--na-bg);color:var(--na-fg)}
+.vr .sgm button[aria-pressed=true][data-vr=Eficaz]{background:var(--tol-solid);color:#FFFFFF}.vr .sgm button[aria-pressed=true][data-vr="No eficaz"]{background:var(--int-solid);color:#FFFFFF}
+.vh{border:1px dashed var(--int-solid);background:var(--surface-2);border-radius:var(--radius-md);padding:10px 12px;font-size:.85rem;margin-top:6px}
+.nchk{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.nlg{display:flex;flex-direction:column;gap:4px;font-size:.85rem;color:var(--muted)}
+.vb2{display:flex;align-items:flex-end;gap:12px;height:170px;padding-top:18px;border-bottom:1px solid var(--line-strong);background:repeating-linear-gradient(to top,transparent 0 33px,var(--line) 33px 34px)}
+.vb2>div{flex:1;display:flex;align-items:flex-end;justify-content:center;gap:4px;height:100%;min-width:0}
+.vb2 .bc{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;width:42%;max-width:26px}
+.vb2 .bc i{display:block;width:100%;border-radius:4px 4px 0 0;min-height:2px}.vb2 .bc b{font-size:.74rem;font-variant-numeric:tabular-nums;margin-bottom:2px}
+.ll{display:flex;gap:14px;font-size:.85rem;margin-top:8px;flex-wrap:wrap}.ll span{display:flex;gap:6px;align-items:center}.ll i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.dueb{font-size:.85rem;font-weight:600}.dueb.l{color:var(--int-fg)}.dueb.s{color:var(--amber-ink)}
+.nimp{display:flex;flex-direction:column;gap:6px;max-height:52vh;overflow:auto}
+.nimp label{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-md);padding:8px 10px;font-size:.88rem;cursor:pointer}
+.nimp input{margin-top:3px;width:16px;height:16px;accent-color:var(--teal);flex:none}
+#cIn{width:100%;margin-top:10px;min-height:70px}
+.nkc .gc-kpi small{display:block;font-size:.78rem;color:var(--muted);margin-top:2px}
+
 @media print{
  .gc-bar,nav,.bar,#toast,.mdl,.btn,.lk{display:none!important}
  body{background:#FFFFFF}
@@ -717,7 +786,7 @@ select.est{width:auto;font-weight:600;font-size:.82rem;border-radius:var(--radiu
       <button data-v="form">Inspección</button>
       <button data-v="prog">Programa <span class="nb" id="nbG" hidden>0</span></button>
       <button data-v="hist">Historial <span class="nb" id="nbH">0</span></button>
-      <button data-v="comp">Compromisos <span class="nb" id="nbC" hidden>0</span></button>
+      <button data-v="comp">Compromisos y NC <span class="nb" id="nbC" hidden>0</span></button>
       <button data-v="dash">Indicadores</button>
       <button data-v="dp">Datos personales <span class="nb" id="nbP" hidden>0</span></button>
       <button data-v="cfg">Configuración</button>
@@ -819,7 +888,7 @@ select.est{width:auto;font-weight:600;font-size:.82rem;border-radius:var(--radiu
 
     <section id="cmpSec">
       <div class="sh"><span class="n">5</span><h3>Compromisos y plan de acción</h3><span class="tag" id="cmpTag">0</span></div>
-      <div class="tw"><table class="ctab"><thead><tr><th style="min-width:220px">Acción comprometida</th><th style="min-width:150px">Responsable</th><th>Fecha límite</th><th></th></tr></thead><tbody id="cmpB"></tbody></table></div>
+      <div class="tw"><table class="ctab"><thead><tr><th style="min-width:220px">Acción comprometida</th><th style="min-width:170px">Punto No cumple</th><th style="min-width:150px">Responsable</th><th>Fecha límite</th><th></th></tr></thead><tbody id="cmpB"></tbody></table></div>
       <div class="row" style="margin-top:10px">
         <button type="button" class="btn s" id="cmpAdd"><i class="fa-solid fa-plus"></i>Agregar compromiso</button>
         <button type="button" class="btn s" id="cmpGen"><i class="fa-solid fa-wand-magic-sparkles"></i>Crear desde puntos no cumplidos</button>
@@ -888,14 +957,187 @@ select.est{width:auto;font-weight:600;font-size:.82rem;border-radius:var(--radiu
   </div>
 </section>
 
-<!-- ============ COMPROMISOS ============ -->
+<!-- ============ COMPROMISOS Y NO CONFORMIDADES ============ -->
 <section class="view" id="v-comp" hidden>
-  <div class="card">
-    <div class="ch"><h2>Seguimiento de compromisos</h2><span class="sm mu">Cierre los compromisos a medida que se subsanan. El cambio queda registrado en el acta.</span></div>
-    <div class="chips" id="cf"></div>
-    <div class="tw"><table><thead><tr><th>Acción comprometida</th><th>Cliente / instalación</th><th>Responsable</th><th>Fecha límite</th><th>Acta</th><th>Estado</th></tr></thead><tbody id="cB"></tbody></table></div>
+  <div class="cpt" role="tablist" id="cpT">
+    <button role="tab" data-cp="cmp" aria-selected="true">Compromisos <span class="c" id="cpN1">0</span></button>
+    <button role="tab" data-cp="reg" aria-selected="false">No conformidades <span class="c" id="cpN2">0</span></button>
+    <button role="tab" data-cp="seg" aria-selected="false">Seguimiento NC <span class="c" id="cpN3">0</span></button>
+    <button role="tab" data-cp="dash" aria-selected="false">Indicadores NC</button>
+  </div>
+  <div class="cpp" id="cp-cmp">
+    <div class="card">
+      <div class="ch"><h2>Seguimiento de compromisos</h2><span class="sm mu">Cierre los compromisos a medida que se subsanan. El cambio queda registrado en el acta. Cada punto No cumple de un acta finalizada genera además una no conformidad.</span></div>
+      <div class="chips" id="cf"></div>
+      <div class="tw"><table><thead><tr><th>Acción comprometida</th><th>Cliente / instalación</th><th>Responsable</th><th>Fecha límite</th><th>Acta / NC</th><th>Estado</th></tr></thead><tbody id="cB"></tbody></table></div>
+    </div>
+  </div>
+  <div class="cpp" id="cp-reg" hidden>
+    <div class="al i" id="nAuto"><i class="fa-solid fa-wand-magic-sparkles"></i><span>Cada punto marcado <b>No cumple</b> en un acta finalizada crea aquí una no conformidad con origen «Inspección de servicio», la foto del hallazgo y el compromiso como corrección inmediata. Complete el análisis de causa, el plan de acción y la verificación de eficacia (ISO 9001, 10.2).</span></div>
+    <div id="nBf"></div>
+    <div class="card">
+      <div class="ch"><h2>Registro de no conformidades</h2>
+        <div class="row" style="flex:0 1 auto">
+          <button class="btn s" id="nNew"><i class="fa-solid fa-plus"></i>Nueva no conformidad</button>
+          <button class="btn s" id="nEx"><i class="fa-solid fa-flask-vial"></i>Ejemplo</button>
+          <button class="btn s" id="nxXls"><i class="fa-solid fa-file-excel"></i>Exportar Excel</button>
+        </div>
+      </div>
+      <div class="flt">
+        <label class="srch">Buscar<i class="fa-solid fa-magnifying-glass"></i><input id="nrq" class="inp" placeholder="Código, descripción, cliente, acta, responsable…"></label>
+        <label>Etapa<select id="nre" class="inp"></select></label>
+        <label>Origen<select id="nro" class="inp"></select></label>
+        <label>Proceso<select id="nrp" class="inp"></select></label>
+        <label>Clasificación<select id="nrt" class="inp"></select></label>
+        <label>Año<select id="nry" class="inp"></select></label>
+      </div>
+      <div class="tw cards"><table><thead><tr><th>Código / fecha</th><th>No conformidad</th><th>Proceso / centro</th><th>Etapa</th><th>Próximo vencimiento</th><th>Responsable</th><th class="ac">Acciones</th></tr></thead><tbody id="nrB"></tbody></table></div>
+    </div>
+  </div>
+  <div class="cpp" id="cp-seg" hidden>
+    <div class="card">
+      <div class="ch"><h2>Acciones del plan</h2><span class="sm mu">Cambie el estado aquí mismo; queda registrado en la ficha de la NC.</span></div>
+      <div class="chips" id="nsf"></div>
+      <div class="tw"><table><thead><tr><th style="min-width:220px">Acción</th><th>NC</th><th>Responsable</th><th>Fecha compromiso</th><th>Estado</th></tr></thead><tbody id="nsB"></tbody></table></div>
+    </div>
+    <div class="card"><div class="ch"><h2>Verificaciones de eficacia pendientes</h2></div><div id="nsV"></div></div>
+    <div class="card"><div class="ch"><h2>Análisis y planes pendientes</h2><span class="sm mu" id="nsAI"></span></div><div id="nsA"></div></div>
+  </div>
+  <div class="cpp" id="cp-dash" hidden>
+    <div class="card">
+      <div class="flt" style="margin:0">
+        <label>Desde<input id="ndD" type="month" class="inp"></label>
+        <label>Hasta<input id="ndH" type="month" class="inp"></label>
+        <label>Proceso<select id="ndP" class="inp"></select></label>
+        <label>Cliente<select id="ndC" class="inp"></select></label>
+      </div>
+    </div>
+    <div class="k nkc" id="ndK"></div>
+    <div class="cg">
+      <div class="card"><div class="ch"><h2>Registradas y cerradas por mes</h2></div><div id="ndMon"></div></div>
+      <div class="card"><div class="ch"><h2>Por etapa</h2></div><div id="ndEt"></div></div>
+      <div class="card"><div class="ch"><h2>Por origen</h2></div><div id="ndOri"></div></div>
+      <div class="card"><div class="ch"><h2>Por proceso</h2></div><div id="ndPro"></div></div>
+      <div class="card"><div class="ch"><h2>Por clasificación</h2></div><div id="ndTip"></div></div>
+      <div class="card"><div class="ch"><h2>Causas raíz por categoría 6M</h2></div><div id="nd6M"></div></div>
+    </div>
+    <div class="card"><div class="ch"><h2>Acciones por responsable</h2><span class="sm mu">Acciones del ciclo vigente de las NC del período</span></div><div id="ndRes"></div></div>
   </div>
 </section>
+
+<!-- ============ FICHA DE NO CONFORMIDAD ============ -->
+<section class="view" id="v-nced" hidden>
+  <p class="sm" style="margin:0"><button class="lk" id="nBack"><i class="fa-solid fa-arrow-left"></i> Volver a no conformidades</button></p>
+  <div class="exb" id="nexb" hidden><i class="fa-solid fa-flask-vial"></i><span>No conformidad de ejemplo cargada para probar el módulo. No se guarda hasta que pulse Guardar; descártela cuando termine.</span></div>
+  <div class="al i" id="nholdB" hidden><i class="fa-solid fa-lock"></i><span>Tratamiento bloqueado a pedido de un titular de datos: la ficha se conserva, pero no se exporta a PDF ni a Excel.</span></div>
+  <form id="nfm" class="paper" novalidate autocomplete="off">
+    <div class="gc-doc">
+      <div class="gc-doc__logo"><img id="nLogo" alt="Logo"></div>
+      <div class="gc-doc__title"><b>Informe de No Conformidad y Acción Correctiva</b><small id="nEmp">Sistema de Gestión de Calidad · ISO 9001:2015, 10.2</small></div>
+      <div class="gc-doc__meta"><dl><dt>Formato</dt><dd id="nCod">—</dd><dt>Código NC</dt><dd id="nFolio">Sin guardar</dd><dt>Etapa</dt><dd id="nEt">—</dd><dt>Actualizado</dt><dd id="nUpd">—</dd></dl></div>
+    </div>
+    <div id="nstp"></div>
+    <div id="nsrc"></div>
+
+    <section id="ns1">
+      <div class="sh"><span class="n">1</span><h3>Identificación</h3></div>
+      <div class="g12">
+        <label class="f c4">Fecha de detección <span class="rq">*</span><input id="n_fec" type="date"></label>
+        <label class="f c4">Origen <span class="rq">*</span><select id="n_ori"></select></label>
+        <label class="f c4">Clasificación <span class="rq">*</span><select id="n_tipo"></select></label>
+        <label class="f c4">Proceso afectado <span class="rq">*</span><select id="n_proc"></select></label>
+        <label class="f c4">Cliente<input id="n_cli" list="n_dl_cli" placeholder="Ej: Torre Andes SpA"></label>
+        <label class="f c4">Centro / instalación<input id="n_ins" list="n_dl_ins" placeholder="Ej: Edificio corporativo Las Condes"></label>
+        <label class="f c4">Referencia de origen<input id="n_ref" placeholder="Folio de acta, informe de auditoría, N° de reclamo"></label>
+        <label class="f c4">Detectado por<input id="n_det" list="n_dl_per" placeholder="Nombre y cargo"></label>
+        <label class="f c4">Responsable de la NC <span class="rq">*</span><input id="n_resp" list="n_dl_per" placeholder="Quien lidera el tratamiento"></label>
+      </div>
+    </section>
+
+    <section id="ns2">
+      <div class="sh"><span class="n">2</span><h3>Descripción de la no conformidad</h3></div>
+      <div class="g12">
+        <label class="f">Qué ocurrió <span class="rq">*</span><textarea id="n_desc" placeholder="Hecho concreto y verificable: qué, dónde, cuándo y cuánto. Describa el hecho, no a la persona."></textarea></label>
+        <label class="f">Requisito incumplido<input id="n_req" placeholder="Ej: ISO 9001 8.5.1 · Contrato del cliente, anexo técnico · Estándar de aseo FO-CAL-09"></label>
+      </div>
+      <label class="drop" id="n_drop" for="n_ph" style="margin-top:12px">
+        <span class="di"><i class="fa-solid fa-camera"></i></span>
+        <b>Agregar evidencia fotográfica</b>
+        <span class="sm mu">Hasta 4 fotos. Enfoque el hallazgo y evite captar rostros. Al comprimirlas se eliminan la ubicación GPS y los metadatos.</span>
+        <input type="file" id="n_ph" accept="image/*" multiple hidden>
+      </label>
+      <div class="gal" id="n_gal"></div>
+    </section>
+
+    <section id="ns3">
+      <div class="sh"><span class="n">3</span><h3>Corrección inmediata</h3><span class="iso">10.2.1 a</span></div>
+      <div class="g12">
+        <label class="f c8">Acción para controlar y corregir el hecho<input id="n_ca" placeholder="Ej: Reposición inmediata de insumos y revisión de los demás pisos"></label>
+        <label class="f c4">Fecha<input id="n_cf" type="date"></label>
+        <label class="f c6">Responsable<input id="n_cr" list="n_dl_per"></label>
+      </div>
+    </section>
+
+    <section id="ns4">
+      <div class="sh"><span class="n">4</span><h3>Análisis de causa</h3><span class="iso">10.2.1 b</span></div>
+      <div class="al w" id="ncicN" hidden style="margin-bottom:12px"><i class="fa-solid fa-rotate"></i><span></span></div>
+      <div class="mt"><span class="sm" style="font-weight:700">Método</span><div class="sgm" id="nmet"><button type="button" data-met="5P">5 porqués</button><button type="button" data-met="ISH">Ishikawa (6M)</button><button type="button" data-met="AMB">Ambos</button></div></div>
+      <div id="nw5"></div>
+      <div id="nwI"><div class="ishg" id="nishG"></div><div class="fishb" id="nfish"></div><button type="button" class="lk" id="nishUse" style="margin-top:6px;font-size:12px"><i class="fa-solid fa-star"></i> Usar las causas marcadas como causa raíz</button></div>
+      <div class="cr-box">
+        <label class="f">Causa raíz <span class="rq">*</span><textarea id="n_causa" placeholder="La causa que, si se elimina, evita que la no conformidad vuelva a ocurrir"></textarea></label>
+      </div>
+      <div style="margin-top:14px">
+        <label class="f" for="n_sim">NC similares y alcance</label>
+        <div class="sim" id="nsimL"></div>
+        <textarea id="n_sim" class="inp" placeholder="¿Existen no conformidades similares, o podría ocurrir en otros centros o procesos? Indique hasta dónde se extienden las acciones."></textarea>
+      </div>
+    </section>
+
+    <section id="ns5">
+      <div class="sh"><span class="n">5</span><h3>Plan de acción</h3><span class="tag" id="naccTag">0</span><span class="iso">10.2.1 c</span></div>
+      <div class="tw"><table class="atab"><thead><tr><th>Tipo</th><th style="min-width:230px">Acción</th><th style="min-width:140px">Responsable</th><th>Fecha compromiso</th><th>Estado</th><th>Fecha implementación</th><th style="min-width:160px">Evidencia</th><th></th></tr></thead><tbody id="naccB"></tbody></table></div>
+      <div class="row" style="margin-top:10px"><button type="button" class="btn s" id="naccAdd"><i class="fa-solid fa-plus"></i>Agregar acción</button></div>
+    </section>
+
+    <section id="ns6">
+      <div class="sh"><span class="n">6</span><h3>Verificación de eficacia</h3><span class="iso">10.2.1 d · e · f</span></div>
+      <div class="g12">
+        <label class="f c4">Fecha programada<input id="n_vfp" type="date"><span class="hint" id="nh_vfp"></span></label>
+        <label class="f c8">Verificador<input id="n_vvr" list="n_dl_per" placeholder="Idealmente distinto del responsable de las acciones"></label>
+        <label class="f">Criterio de eficacia<input id="n_vcr" placeholder="Ej: cero reclamos por el mismo motivo y 4 inspecciones sin el hallazgo durante 30 días"></label>
+      </div>
+      <div class="vr" style="margin-top:12px;display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span class="sm" style="font-weight:700">Resultado</span><div class="sgm" id="nvres"><button type="button" data-vr="Eficaz">Eficaz</button><button type="button" data-vr="No eficaz">No eficaz</button></div><span class="sm mu" id="nvresI"></span></div>
+      <div class="g12" style="margin-top:10px">
+        <label class="f c4">Fecha de verificación<input id="n_vfv" type="date"></label>
+        <label class="f c8">Resultado observado<input id="n_vco" placeholder="Qué se revisó y qué se encontró"></label>
+      </div>
+      <div class="nchk">
+        <label class="ckl"><input type="checkbox" id="n_rie">Se actualizaron los riesgos y oportunidades del proceso (6.1)</label>
+        <label class="ckl"><input type="checkbox" id="n_sgc">Se hicieron cambios en el SGC (procedimientos, formatos, capacitación)</label>
+        <input id="n_sgcd" class="inp" placeholder="Detalle de los cambios: documento, versión, fecha" hidden aria-label="Detalle de los cambios en el SGC">
+      </div>
+      <div id="nvhist"></div>
+    </section>
+
+    <section>
+      <div class="sh"><span class="n">7</span><h3>Historial de la ficha</h3></div>
+      <div class="nlg" id="nlogL"></div>
+    </section>
+  </form>
+  <div class="errs" id="nerrs" hidden></div>
+  <div class="bar">
+    <div class="bl"><span id="nbSt"></span><span id="nbDue" class="dueb"></span></div>
+    <div class="br">
+      <button type="button" class="btn d" id="nbAnul" hidden><i class="fa-solid fa-ban"></i>Anular</button>
+      <button type="button" class="btn d" id="nbDel" hidden><i class="fa-solid fa-trash-can"></i>Eliminar</button>
+      <button type="button" class="btn" id="nbHold" hidden></button>
+      <button type="button" class="btn" id="nbPdf"><i class="fa-solid fa-file-pdf"></i>Ver PDF</button>
+      <button type="button" class="btn p" id="nbSave"><i class="fa-solid fa-floppy-disk"></i>Guardar</button>
+    </div>
+  </div>
+</section>
+<datalist id="n_dl_cli"></datalist><datalist id="n_dl_ins"></datalist><datalist id="n_dl_per"></datalist>
 
 <!-- ============ INDICADORES ============ -->
 <section class="view" id="v-dash" hidden>
@@ -1046,13 +1288,27 @@ select.est{width:auto;font-weight:600;font-size:.82rem;border-radius:var(--radiu
       <div class="lst" id="kL"></div>
     </div>
     <div class="card">
+      <h2>No conformidades (ISO 9001 · 10.2)</h2>
+      <p class="sm mu" style="margin:0">Formato del informe de no conformidad y plazos de seguimiento. Las NC se crean solas desde los puntos No cumple de las actas finalizadas.</p>
+      <div class="g12">
+        <label class="f c4">Código del formato NC<input id="ncCod" class="inp" placeholder="Ej: FO-CAL-10"></label>
+        <label class="f c4">Versión<input id="ncVer" class="inp" placeholder="Ej: 01"></label>
+        <label class="f c4">Días para analizar la causa<input id="ncAn" class="inp" type="number" min="1" max="90" inputmode="numeric" placeholder="10"></label>
+        <label class="f c4">Días para verificar eficacia<input id="ncVe" class="inp" type="number" min="1" max="365" inputmode="numeric" placeholder="30"></label>
+        <label class="f c4">Aviso previo (días)<input id="ncSo" class="inp" type="number" min="1" max="60" inputmode="numeric" placeholder="7"></label>
+      </div>
+      <div><button class="btn s n adm" id="ncPar"><i class="fa-solid fa-check"></i>Guardar formato y plazos</button></div>
+      <label class="f">Procesos del SGC (uno por línea)<textarea id="ncPro" class="inp" rows="5"></textarea></label>
+      <div><button class="btn s n adm" id="ncProS"><i class="fa-solid fa-check"></i>Guardar procesos</button></div>
+    </div>
+    <div class="card">
       <h2>Apariencia</h2>
       <p class="cfgsub" style="margin:0">Tema de la aplicación en este equipo. El acta en PDF y la impresión se generan siempre en tema claro.</p>
       <label class="f" style="max-width:280px">Tema<select id="cTheme" class="inp"><option value="auto">Según el equipo</option><option value="light">Claro</option><option value="dark">Oscuro</option></select></label>
     </div>
     <div class="card">
       <h2>Respaldo de datos</h2>
-      <p class="sm mu" style="margin:0">Descargue un respaldo completo (actas, fotos y firmas) o restaure uno anterior. Al restaurar se agregan las actas que no existan; no se borra nada.</p>
+      <p class="sm mu" style="margin:0">Descargue un respaldo completo (actas, fotos, firmas y no conformidades) o restaure uno anterior. Al restaurar se agregan los registros que no existan; no se borra nada.</p>
       <div class="row"><button class="btn s adm" id="bkE"><i class="fa-solid fa-download"></i>Descargar respaldo</button><label class="btn s adm" for="bkI"><i class="fa-solid fa-upload"></i>Restaurar respaldo</label><input type="file" id="bkI" accept=".json,application/json" hidden></div>
       <p class="sm mu" id="stInfo" style="margin:0"></p>
     </div>
@@ -1075,7 +1331,7 @@ select.est{width:auto;font-weight:600;font-size:.82rem;border-radius:var(--radiu
 </div></div>
 <div class="mdl" id="cfm" hidden><div class="mp cf">
   <div class="mh"><div><b id="cT">Confirmar</b></div><button class="mx" data-cx aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button></div>
-  <div class="mb"><p id="cX" style="margin:0"></p></div>
+  <div class="mb"><p id="cX" style="margin:0"></p><textarea id="cIn" class="inp" hidden aria-label="Motivo"></textarea></div>
   <div class="mf"><button class="btn" data-cx>Cancelar</button><button class="btn p" id="cOk">Aceptar</button></div>
 </div></div>
 
@@ -1105,7 +1361,7 @@ const gcEnt = v => { const t = String(v ?? '').replace(/\s/g, '').replace(/\.(?=
 
 'use strict';
 /* Íconos SVG en línea (trazo 2px, Lucide) que reemplazan las etiquetas <i class="fa-…"> */
-const ICO={"arrow-right":"<path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/>","briefcase":"<path d=\"M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16\"/><rect width=\"20\" height=\"14\" x=\"2\" y=\"6\" rx=\"2\"/>","broom":"<path d=\"m9.06 11.9 8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08\"/><path d=\"M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02z\"/>","bug":"<path d=\"m8 2 1.88 1.88\"/><path d=\"M14.12 3.88 16 2\"/><path d=\"M9 7.13v-1a3.003 3.003 0 1 1 6 0v1\"/><path d=\"M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6\"/><path d=\"M12 20v-9\"/><path d=\"M6.53 9C4.6 8.8 3 7.1 3 5\"/><path d=\"M6 13H2\"/><path d=\"M3 21c0-2.1 1.7-3.9 3.8-4\"/><path d=\"M20.97 5c0 2.1-1.6 3.8-3.5 4\"/><path d=\"M22 13h-4\"/><path d=\"M17.2 17c2.1.1 3.8 1.9 3.8 4\"/>","building":"<path d=\"M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z\"/><path d=\"M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2\"/><path d=\"M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2\"/><path d=\"M10 6h4\"/><path d=\"M10 10h4\"/><path d=\"M10 14h4\"/><path d=\"M10 18h4\"/>","building-circle-exclamation":"<rect width=\"16\" height=\"20\" x=\"4\" y=\"2\" rx=\"2\" ry=\"2\"/><path d=\"M9 22v-4h6v4\"/><path d=\"M8 6h.01\"/><path d=\"M16 6h.01\"/><path d=\"M12 6h.01\"/><path d=\"M12 10h.01\"/><path d=\"M12 14h.01\"/><path d=\"M16 10h.01\"/><path d=\"M16 14h.01\"/><path d=\"M8 10h.01\"/><path d=\"M8 14h.01\"/>","calendar-plus":"<path d=\"M8 2v4\"/><path d=\"M16 2v4\"/><path d=\"M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8\"/><path d=\"M3 10h18\"/><path d=\"M16 19h6\"/><path d=\"M19 16v6\"/>","camera":"<path d=\"M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z\"/><circle cx=\"12\" cy=\"13\" r=\"3\"/>","chart-column":"<path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><path d=\"M18 17V9\"/><path d=\"M13 17V5\"/><path d=\"M8 17v-3\"/>","chart-simple":"<line x1=\"18\" x2=\"18\" y1=\"20\" y2=\"10\"/><line x1=\"12\" x2=\"12\" y1=\"20\" y2=\"4\"/><line x1=\"6\" x2=\"6\" y1=\"20\" y2=\"14\"/>","check":"<path d=\"M20 6 9 17l-5-5\"/>","circle-check":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m9 12 2 2 4-4\"/>","circle-exclamation":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"12\" x2=\"12\" y1=\"8\" y2=\"12\"/><line x1=\"12\" x2=\"12.01\" y1=\"16\" y2=\"16\"/>","circle-info":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4\"/><path d=\"M12 8h.01\"/>","clipboard":"<rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\"/><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\"/>","clipboard-check":"<rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\"/><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\"/><path d=\"m9 14 2 2 4-4\"/>","clock":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><polyline points=\"12 6 12 12 16 14\"/>","comment":"<path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/>","comment-dots":"<path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/><path d=\"M8 10h.01\"/><path d=\"M12 10h.01\"/><path d=\"M16 10h.01\"/>","download":"<path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><polyline points=\"7 10 12 15 17 10\"/><line x1=\"12\" x2=\"12\" y1=\"15\" y2=\"3\"/>","eraser":"<path d=\"m7 21-4.3-4.3c-1-1-1-2.5 0-3.4l9.6-9.6c1-1 2.5-1 3.4 0l5.6 5.6c1 1 1 2.5 0 3.4L13 21\"/><path d=\"M22 21H7\"/><path d=\"m5 11 9 9\"/>","eye":"<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>","file-excel":"<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M8 13h2\"/><path d=\"M14 13h2\"/><path d=\"M8 17h2\"/><path d=\"M14 17h2\"/>","file-pdf":"<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M10 9H8\"/><path d=\"M16 13H8\"/><path d=\"M16 17H8\"/>","file-pen":"<path d=\"M12.5 22H18a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v9.5\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M13.378 15.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z\"/>","file-shield":"<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><rect width=\"8\" height=\"6\" x=\"8\" y=\"12\" rx=\"1\"/><path d=\"M10 12v-2a2 2 0 1 1 4 0v2\"/>","flask":"<path d=\"M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2\"/><path d=\"M8.5 2h7\"/><path d=\"M7 16h10\"/>","flask-vial":"<path d=\"M9 2v17.5A2.5 2.5 0 0 1 6.5 22A2.5 2.5 0 0 1 4 19.5V2\"/><path d=\"M20 2v17.5a2.5 2.5 0 0 1-2.5 2.5a2.5 2.5 0 0 1-2.5-2.5V2\"/><path d=\"M3 2h7\"/><path d=\"M14 2h7\"/><path d=\"M9 16H4\"/><path d=\"M20 16h-5\"/>","floppy-disk":"<path d=\"M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z\"/><path d=\"M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7\"/><path d=\"M7 3v4a1 1 0 0 0 1 1h7\"/>","folder-open":"<path d=\"m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2\"/>","gear":"<path d=\"M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>","handshake":"<path d=\"m11 17 2 2a1 1 0 1 0 3-3\"/><path d=\"m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4\"/><path d=\"m21 3 1 11h-2\"/><path d=\"M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3\"/><path d=\"M3 4h8\"/>","helmet-safety":"<path d=\"M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5\"/><path d=\"M14 6a6 6 0 0 1 6 6v3\"/><path d=\"M4 15v-3a6 6 0 0 1 6-6\"/><rect x=\"2\" y=\"15\" width=\"20\" height=\"4\" rx=\"1\"/>","hourglass-end":"<path d=\"M5 22h14\"/><path d=\"M5 2h14\"/><path d=\"M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22\"/><path d=\"M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2\"/>","house":"<path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\"/><path d=\"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/>","image":"<rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" ry=\"2\"/><circle cx=\"9\" cy=\"9\" r=\"2\"/><path d=\"m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21\"/>","inbox":"<polyline points=\"22 12 16 12 14 15 10 15 8 12 2 12\"/><path d=\"M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z\"/>","layer-group":"<path d=\"m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z\"/><path d=\"m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65\"/><path d=\"m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65\"/>","list":"<path d=\"M3 12h.01\"/><path d=\"M3 18h.01\"/><path d=\"M3 6h.01\"/><path d=\"M8 12h13\"/><path d=\"M8 18h13\"/><path d=\"M8 6h13\"/>","list-check":"<path d=\"m3 17 2 2 4-4\"/><path d=\"m3 7 2 2 4-4\"/><path d=\"M13 6h8\"/><path d=\"M13 12h8\"/><path d=\"M13 18h8\"/>","lock":"<rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 10 0v4\"/>","lock-open":"<rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 9.9-1\"/>","magnifying-glass":"<circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.3-4.3\"/>","mug-hot":"<path d=\"M10 2v2\"/><path d=\"M14 2v2\"/><path d=\"M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1\"/><path d=\"M6 2v2\"/>","pen":"<path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\"/><path d=\"m15 5 4 4\"/>","pen-nib":"<path d=\"M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z\"/><path d=\"m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18\"/><path d=\"m2.3 2.3 7.286 7.286\"/><circle cx=\"11\" cy=\"11\" r=\"2\"/>","plus":"<path d=\"M5 12h14\"/><path d=\"M12 5v14\"/>","restroom":"<path d=\"M10 4 8 6\"/><path d=\"M17 19v2\"/><path d=\"M2 12h20\"/><path d=\"M7 19v2\"/><path d=\"M9 5 7.621 3.621A2.121 2.121 0 0 0 4 5v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5\"/>","rotate":"<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/>","scale-balanced":"<path d=\"m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z\"/><path d=\"m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z\"/><path d=\"M7 21h10\"/><path d=\"M12 3v18\"/><path d=\"M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2\"/>","shield-halved":"<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"/><path d=\"M12 22V2\"/>","signature":"<path d=\"m21 17-2.156-1.868A.5.5 0 0 0 18 15.5v.5a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1c0-2.545-3.991-3.97-8.5-4a1 1 0 0 0 0 5c4.153 0 4.745-11.295 5.708-13.5a2.5 2.5 0 1 1 3.31 3.284\"/><path d=\"M3 21h18\"/>","spinner":"<path d=\"M21 12a9 9 0 1 1-6.219-8.56\"/>","trash-can":"<path d=\"M3 6h18\"/><path d=\"M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6\"/><path d=\"M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2\"/><line x1=\"10\" x2=\"10\" y1=\"11\" y2=\"17\"/><line x1=\"14\" x2=\"14\" y1=\"11\" y2=\"17\"/>","triangle-exclamation":"<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/>","upload":"<path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><polyline points=\"17 8 12 3 7 8\"/><line x1=\"12\" x2=\"12\" y1=\"3\" y2=\"15\"/>","user-tie":"<circle cx=\"12\" cy=\"8\" r=\"5\"/><path d=\"M20 21a8 8 0 0 0-16 0\"/>","users":"<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/><path d=\"M16 3.13a4 4 0 0 1 0 7.75\"/>","wand-magic-sparkles":"<path d=\"m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72\"/><path d=\"m14 7 3 3\"/><path d=\"M5 6v4\"/><path d=\"M19 14v4\"/><path d=\"M10 2v2\"/><path d=\"M7 8H3\"/><path d=\"M21 16h-4\"/><path d=\"M11 3H9\"/>","xmark":"<path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/>","file-import":"<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M12 12v6\"/><path d=\"m15 15-3-3-3 3\"/>","circle-half":"<path d=\"M12 8a2.83 2.83 0 0 0 4 4 4 4 0 1 1-4-4\"/><path d=\"M12 2v2\"/><path d=\"M12 20v2\"/><path d=\"m4.9 4.9 1.4 1.4\"/><path d=\"m17.7 17.7 1.4 1.4\"/><path d=\"M2 12h2\"/><path d=\"M20 12h2\"/><path d=\"m6.3 17.7-1.4 1.4\"/><path d=\"m19.1 4.9-1.4 1.4\"/>"}
+const ICO={"arrow-right":"<path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/>","briefcase":"<path d=\"M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16\"/><rect width=\"20\" height=\"14\" x=\"2\" y=\"6\" rx=\"2\"/>","broom":"<path d=\"m9.06 11.9 8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08\"/><path d=\"M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02z\"/>","bug":"<path d=\"m8 2 1.88 1.88\"/><path d=\"M14.12 3.88 16 2\"/><path d=\"M9 7.13v-1a3.003 3.003 0 1 1 6 0v1\"/><path d=\"M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6\"/><path d=\"M12 20v-9\"/><path d=\"M6.53 9C4.6 8.8 3 7.1 3 5\"/><path d=\"M6 13H2\"/><path d=\"M3 21c0-2.1 1.7-3.9 3.8-4\"/><path d=\"M20.97 5c0 2.1-1.6 3.8-3.5 4\"/><path d=\"M22 13h-4\"/><path d=\"M17.2 17c2.1.1 3.8 1.9 3.8 4\"/>","building":"<path d=\"M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z\"/><path d=\"M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2\"/><path d=\"M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2\"/><path d=\"M10 6h4\"/><path d=\"M10 10h4\"/><path d=\"M10 14h4\"/><path d=\"M10 18h4\"/>","building-circle-exclamation":"<rect width=\"16\" height=\"20\" x=\"4\" y=\"2\" rx=\"2\" ry=\"2\"/><path d=\"M9 22v-4h6v4\"/><path d=\"M8 6h.01\"/><path d=\"M16 6h.01\"/><path d=\"M12 6h.01\"/><path d=\"M12 10h.01\"/><path d=\"M12 14h.01\"/><path d=\"M16 10h.01\"/><path d=\"M16 14h.01\"/><path d=\"M8 10h.01\"/><path d=\"M8 14h.01\"/>","calendar-plus":"<path d=\"M8 2v4\"/><path d=\"M16 2v4\"/><path d=\"M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8\"/><path d=\"M3 10h18\"/><path d=\"M16 19h6\"/><path d=\"M19 16v6\"/>","camera":"<path d=\"M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z\"/><circle cx=\"12\" cy=\"13\" r=\"3\"/>","chart-column":"<path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><path d=\"M18 17V9\"/><path d=\"M13 17V5\"/><path d=\"M8 17v-3\"/>","chart-simple":"<line x1=\"18\" x2=\"18\" y1=\"20\" y2=\"10\"/><line x1=\"12\" x2=\"12\" y1=\"20\" y2=\"4\"/><line x1=\"6\" x2=\"6\" y1=\"20\" y2=\"14\"/>","check":"<path d=\"M20 6 9 17l-5-5\"/>","circle-check":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m9 12 2 2 4-4\"/>","circle-exclamation":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"12\" x2=\"12\" y1=\"8\" y2=\"12\"/><line x1=\"12\" x2=\"12.01\" y1=\"16\" y2=\"16\"/>","circle-info":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4\"/><path d=\"M12 8h.01\"/>","clipboard":"<rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\"/><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\"/>","clipboard-check":"<rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\"/><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\"/><path d=\"m9 14 2 2 4-4\"/>","clock":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><polyline points=\"12 6 12 12 16 14\"/>","comment":"<path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/>","comment-dots":"<path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/><path d=\"M8 10h.01\"/><path d=\"M12 10h.01\"/><path d=\"M16 10h.01\"/>","download":"<path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><polyline points=\"7 10 12 15 17 10\"/><line x1=\"12\" x2=\"12\" y1=\"15\" y2=\"3\"/>","eraser":"<path d=\"m7 21-4.3-4.3c-1-1-1-2.5 0-3.4l9.6-9.6c1-1 2.5-1 3.4 0l5.6 5.6c1 1 1 2.5 0 3.4L13 21\"/><path d=\"M22 21H7\"/><path d=\"m5 11 9 9\"/>","eye":"<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>","file-excel":"<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M8 13h2\"/><path d=\"M14 13h2\"/><path d=\"M8 17h2\"/><path d=\"M14 17h2\"/>","file-pdf":"<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M10 9H8\"/><path d=\"M16 13H8\"/><path d=\"M16 17H8\"/>","file-pen":"<path d=\"M12.5 22H18a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v9.5\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M13.378 15.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z\"/>","file-shield":"<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><rect width=\"8\" height=\"6\" x=\"8\" y=\"12\" rx=\"1\"/><path d=\"M10 12v-2a2 2 0 1 1 4 0v2\"/>","flask":"<path d=\"M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2\"/><path d=\"M8.5 2h7\"/><path d=\"M7 16h10\"/>","flask-vial":"<path d=\"M9 2v17.5A2.5 2.5 0 0 1 6.5 22A2.5 2.5 0 0 1 4 19.5V2\"/><path d=\"M20 2v17.5a2.5 2.5 0 0 1-2.5 2.5a2.5 2.5 0 0 1-2.5-2.5V2\"/><path d=\"M3 2h7\"/><path d=\"M14 2h7\"/><path d=\"M9 16H4\"/><path d=\"M20 16h-5\"/>","floppy-disk":"<path d=\"M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z\"/><path d=\"M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7\"/><path d=\"M7 3v4a1 1 0 0 0 1 1h7\"/>","folder-open":"<path d=\"m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2\"/>","gear":"<path d=\"M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>","handshake":"<path d=\"m11 17 2 2a1 1 0 1 0 3-3\"/><path d=\"m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4\"/><path d=\"m21 3 1 11h-2\"/><path d=\"M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3\"/><path d=\"M3 4h8\"/>","helmet-safety":"<path d=\"M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5\"/><path d=\"M14 6a6 6 0 0 1 6 6v3\"/><path d=\"M4 15v-3a6 6 0 0 1 6-6\"/><rect x=\"2\" y=\"15\" width=\"20\" height=\"4\" rx=\"1\"/>","hourglass-end":"<path d=\"M5 22h14\"/><path d=\"M5 2h14\"/><path d=\"M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22\"/><path d=\"M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2\"/>","house":"<path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\"/><path d=\"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/>","image":"<rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" ry=\"2\"/><circle cx=\"9\" cy=\"9\" r=\"2\"/><path d=\"m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21\"/>","inbox":"<polyline points=\"22 12 16 12 14 15 10 15 8 12 2 12\"/><path d=\"M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z\"/>","layer-group":"<path d=\"m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z\"/><path d=\"m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65\"/><path d=\"m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65\"/>","list":"<path d=\"M3 12h.01\"/><path d=\"M3 18h.01\"/><path d=\"M3 6h.01\"/><path d=\"M8 12h13\"/><path d=\"M8 18h13\"/><path d=\"M8 6h13\"/>","list-check":"<path d=\"m3 17 2 2 4-4\"/><path d=\"m3 7 2 2 4-4\"/><path d=\"M13 6h8\"/><path d=\"M13 12h8\"/><path d=\"M13 18h8\"/>","lock":"<rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 10 0v4\"/>","lock-open":"<rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 9.9-1\"/>","magnifying-glass":"<circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.3-4.3\"/>","mug-hot":"<path d=\"M10 2v2\"/><path d=\"M14 2v2\"/><path d=\"M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1\"/><path d=\"M6 2v2\"/>","pen":"<path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\"/><path d=\"m15 5 4 4\"/>","pen-nib":"<path d=\"M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z\"/><path d=\"m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18\"/><path d=\"m2.3 2.3 7.286 7.286\"/><circle cx=\"11\" cy=\"11\" r=\"2\"/>","plus":"<path d=\"M5 12h14\"/><path d=\"M12 5v14\"/>","restroom":"<path d=\"M10 4 8 6\"/><path d=\"M17 19v2\"/><path d=\"M2 12h20\"/><path d=\"M7 19v2\"/><path d=\"M9 5 7.621 3.621A2.121 2.121 0 0 0 4 5v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5\"/>","rotate":"<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/>","scale-balanced":"<path d=\"m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z\"/><path d=\"m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z\"/><path d=\"M7 21h10\"/><path d=\"M12 3v18\"/><path d=\"M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2\"/>","shield-halved":"<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"/><path d=\"M12 22V2\"/>","signature":"<path d=\"m21 17-2.156-1.868A.5.5 0 0 0 18 15.5v.5a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1c0-2.545-3.991-3.97-8.5-4a1 1 0 0 0 0 5c4.153 0 4.745-11.295 5.708-13.5a2.5 2.5 0 1 1 3.31 3.284\"/><path d=\"M3 21h18\"/>","spinner":"<path d=\"M21 12a9 9 0 1 1-6.219-8.56\"/>","trash-can":"<path d=\"M3 6h18\"/><path d=\"M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6\"/><path d=\"M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2\"/><line x1=\"10\" x2=\"10\" y1=\"11\" y2=\"17\"/><line x1=\"14\" x2=\"14\" y1=\"11\" y2=\"17\"/>","triangle-exclamation":"<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/>","upload":"<path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><polyline points=\"17 8 12 3 7 8\"/><line x1=\"12\" x2=\"12\" y1=\"3\" y2=\"15\"/>","user-tie":"<circle cx=\"12\" cy=\"8\" r=\"5\"/><path d=\"M20 21a8 8 0 0 0-16 0\"/>","users":"<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/><path d=\"M16 3.13a4 4 0 0 1 0 7.75\"/>","wand-magic-sparkles":"<path d=\"m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72\"/><path d=\"m14 7 3 3\"/><path d=\"M5 6v4\"/><path d=\"M19 14v4\"/><path d=\"M10 2v2\"/><path d=\"M7 8H3\"/><path d=\"M21 16h-4\"/><path d=\"M11 3H9\"/>","xmark":"<path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/>","file-import":"<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M12 12v6\"/><path d=\"m15 15-3-3-3 3\"/>","circle-half":"<path d=\"M12 8a2.83 2.83 0 0 0 4 4 4 4 0 1 1-4-4\"/><path d=\"M12 2v2\"/><path d=\"M12 20v2\"/><path d=\"m4.9 4.9 1.4 1.4\"/><path d=\"m17.7 17.7 1.4 1.4\"/><path d=\"M2 12h2\"/><path d=\"M20 12h2\"/><path d=\"m6.3 17.7-1.4 1.4\"/><path d=\"m19.1 4.9-1.4 1.4\"/>","file-circle-exclamation":"<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/> <path d=\"M12 9v4\"/> <path d=\"M12 17h.01\"/>","star":"<polygon points=\"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2\"/>","ban":"<circle cx=\"12\" cy=\"12\" r=\"10\"/> <path d=\"m4.9 4.9 14.2 14.2\"/>","stopwatch":"<line x1=\"10\" x2=\"14\" y1=\"2\" y2=\"2\"/> <line x1=\"12\" x2=\"15\" y1=\"14\" y2=\"11\"/> <circle cx=\"12\" cy=\"14\" r=\"8\"/>","ruler":"<path d=\"M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z\"/> <path d=\"m14.5 12.5 2-2\"/> <path d=\"m11.5 9.5 2-2\"/> <path d=\"m8.5 6.5 2-2\"/> <path d=\"m17.5 15.5 2-2\"/>","people-group":"<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/> <circle cx=\"9\" cy=\"7\" r=\"4\"/> <path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/> <path d=\"M16 3.13a4 4 0 0 1 0 7.75\"/>","magnifying-glass-chart":"<path d=\"M3 7V5a2 2 0 0 1 2-2h2\"/> <path d=\"M17 3h2a2 2 0 0 1 2 2v2\"/> <path d=\"M21 17v2a2 2 0 0 1-2 2h-2\"/> <path d=\"M7 21H5a2 2 0 0 1-2-2v-2\"/> <circle cx=\"12\" cy=\"12\" r=\"3\"/> <path d=\"m16 16-1.9-1.9\"/>","list-ol":"<line x1=\"10\" x2=\"21\" y1=\"6\" y2=\"6\"/> <line x1=\"10\" x2=\"21\" y1=\"12\" y2=\"12\"/> <line x1=\"10\" x2=\"21\" y1=\"18\" y2=\"18\"/> <path d=\"M4 6h1v4\"/> <path d=\"M4 10h2\"/> <path d=\"M6 18H4c0-1 2-2 2-3s-1-1.5-2-1\"/>","hourglass-half":"<path d=\"M5 22h14\"/> <path d=\"M5 2h14\"/> <path d=\"M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22\"/> <path d=\"M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2\"/>","gears":"<path d=\"M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z\"/> <path d=\"M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z\"/> <path d=\"M12 2v2\"/> <path d=\"M12 22v-2\"/> <path d=\"m17 20.66-1-1.73\"/> <path d=\"M11 10.27 7 3.34\"/> <path d=\"m20.66 17-1.73-1\"/> <path d=\"m3.34 7 1.73 1\"/> <path d=\"M14 12h8\"/> <path d=\"M2 12h2\"/> <path d=\"m20.66 7-1.73 1\"/> <path d=\"m3.34 17 1.73-1\"/> <path d=\"m17 3.34-1 1.73\"/> <path d=\"m11 13.73-4 6.93\"/>","cloud-sun":"<path d=\"M12 2v2\"/> <path d=\"m4.93 4.93 1.41 1.41\"/> <path d=\"M20 12h2\"/> <path d=\"m19.07 4.93-1.41 1.41\"/> <path d=\"M15.947 12.65a4 4 0 0 0-5.925-4.128\"/> <path d=\"M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z\"/>","calendar-check":"<path d=\"M8 2v4\"/> <path d=\"M16 2v4\"/> <rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\"/> <path d=\"M3 10h18\"/> <path d=\"m9 16 2 2 4-4\"/>","bullseye":"<circle cx=\"12\" cy=\"12\" r=\"10\"/> <circle cx=\"12\" cy=\"12\" r=\"6\"/> <circle cx=\"12\" cy=\"12\" r=\"2\"/>","arrow-down":"<path d=\"M12 5v14\"/> <path d=\"m19 12-7 7-7-7\"/>","sun":"<circle cx=\"12\" cy=\"12\" r=\"4\"/> <path d=\"M12 2v2\"/> <path d=\"M12 20v2\"/> <path d=\"m4.93 4.93 1.41 1.41\"/> <path d=\"m17.66 17.66 1.41 1.41\"/> <path d=\"M2 12h2\"/> <path d=\"M20 12h2\"/> <path d=\"m6.34 17.66-1.41 1.41\"/> <path d=\"m19.07 4.93-1.41 1.41\"/>","moon":"<path d=\"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z\"/>","desktop":"<rect width=\"20\" height=\"14\" x=\"2\" y=\"3\" rx=\"2\"/> <line x1=\"8\" x2=\"16\" y1=\"21\" y2=\"21\"/> <line x1=\"12\" x2=\"12\" y1=\"17\" y2=\"21\"/>","arrow-left":"<path d=\"m12 19-7-7 7-7\"/><path d=\"M19 12H5\"/>","clock-rotate-left":"<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/><path d=\"M12 7v5l4 2\"/>"}
 ;
 function icoFix(root){(root||document).querySelectorAll('i[class*="fa-"]').forEach(i=>{const n=[...i.classList].map(c=>c.slice(3)).find(c=>ICO[c]);if(!n)return;const g=document.createElementNS('http://www.w3.org/2000/svg','svg');g.setAttribute('viewBox','0 0 24 24');g.setAttribute('class','ic'+(n=='spinner'?' spin':''));g.setAttribute('aria-hidden','true');g.innerHTML=ICO[n];const st=i.getAttribute('style');if(st)g.setAttribute('style',st);i.replaceWith(g)})}
 new MutationObserver(ms=>{for(const m of ms)for(const n of m.addedNodes)if(n.nodeType==1){if(n.matches&&n.matches('i[class*="fa-"]'))icoFix(n.parentNode);else if(n.querySelector)icoFix(n)}}).observe(document.body,{childList:true,subtree:true});icoFix(document);
@@ -1224,7 +1480,7 @@ async function initStore(){
  if(Cl.mode!='connecting')return;
  let db=null;try{db=await window.claude.use('db')}catch(e){}
  if(!db){Cl.mode='local';badge();refreshAll();return}
- Cl.db=db;Cl.mode='cloud';V=[];K=[];S=[];BR={};ARC=[];BRE=[];ACC=[];PR={};PRG=[];
+ Cl.db=db;Cl.mode='cloud';if(window.NCM)NCM.init(db);V=[];K=[];S=[];BR={};ARC=[];BRE=[];ACC=[];PR={};PRG=[];
  try{const u=await window.claude.use('user');Cl.user=u;if(u){const m=await u.me();Cl.me=(m&&m.name)||'';Cl.email=(m&&m.email)||'';Cl.meId=(await u.id())||(m&&m.id)||null;Cl.admin=!!((await u.isOwner())||(await u.canEdit()))}else Cl.admin=false}catch(e){Cl.admin=false}
  const er=e=>{console.error(e);Cl.mode='error';badge()};
  db.collection('visitas').onSnapshot(s=>{V=s.docs.map(d=>d.data()).filter(x=>x&&x.id);sortV();refreshAll();badge()},er);
@@ -1250,24 +1506,25 @@ function brandApply(){const emp=BR.empresa||'';
 
 /* ---------- Navegación ---------- */
 let VIEW='home';
-function go(v){VIEW=v;$$('.view[id^=v-]').forEach(s=>s.hidden=s.id!='v-'+v);$$('#nav button').forEach(b=>{const on=b.dataset.v==v;b.classList.toggle('on',on);if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
- if(v=='form'&&!CUR)newForm();if(v=='hist')histRender();if(v=='comp')compRender();if(v=='dash')dashRender();if(v=='cfg')cfgRender();if(v=='dp')dpRender();if(v=='home')homeRender();if(v=='prog')prgRender();scrollTo(0,0)}
+function go(v){VIEW=v;$$('.view[id^=v-]').forEach(s=>s.hidden=s.id!='v-'+v);$$('#nav button').forEach(b=>{const on=b.dataset.v==v||(v=='nced'&&b.dataset.v=='comp');b.classList.toggle('on',on);if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+ if(v=='form'&&!CUR)newForm();if(v=='hist')histRender();if(v=='comp')compRender();if(v=='dash')dashRender();if(v=='cfg')cfgRender();if(v=='dp')dpRender();if(v=='home')homeRender();if(v=='prog')prgRender();if(window.NCM)NCM.onView(v);scrollTo(0,0)}
 $('#nav').addEventListener('click',e=>{const b=e.target.closest('button[data-v]');if(b)go(b.dataset.v)});
 $('#goHome').onclick=()=>go('home');
-document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)go(g.dataset.go);if(e.target.closest('[data-new]'))startNew()});
+document.addEventListener('click',e=>{const cg=e.target.closest('[data-cpgo]');if(cg){go('comp');if(window.NCM)NCM.cpGo(cg.dataset.cpgo);return}const g=e.target.closest('[data-go]');if(g)go(g.dataset.go);if(e.target.closest('[data-new]'))startNew()});
 
 /* ---------- Confirmación ---------- */
-function ask(t,x,ok,lbl='Aceptar',danger,onCancel){$('#cT').textContent=t;$('#cX').textContent=x;const b=$('#cOk');b.textContent=lbl;b.className='btn '+(danger?'d':'p');$('#cfm').hidden=false;
+function ask(t,x,ok,lbl='Aceptar',danger,onCancel){$('#cT').textContent=t;{const ci=$('#cIn');if(ci)ci.hidden=true}$('#cX').textContent=x;const b=$('#cOk');b.textContent=lbl;b.className='btn '+(danger?'d':'p');$('#cfm').hidden=false;
  $$('#cfm [data-cx]').forEach(c=>c.onclick=()=>{$('#cfm').hidden=true;if(onCancel)onCancel()});
  b.onclick=()=>{$('#cfm').hidden=true;ok()}}
 
 /* ---------- Compromisos helpers ---------- */
+function ncChip(vid,it){const n=it&&window.NCM&&NCM.ncFor(vid,it);if(!n)return'';const ce=NCM.stage(n)=='ce';return`<button type="button" class="ncl${ce?' ok':''}" data-nopen="${n.id}" title="Abrir la no conformidad">${esc(n.cod)}</button>`}
 const allComp=()=>V.filter(v=>v.est=='cerrada').flatMap(v=>(v.cmp||[]).map(c=>({...c,v})));
 const isLate=c=>c.e!='Cerrado'&&c.f&&c.f<today();
 
 /* ---------- Refrescos ---------- */
 function refreshAll(){lists();$('#nbH').textContent=V.length;const open=allComp().filter(c=>c.e!='Cerrado').length;$('#nbC').textContent=open;$('#nbC').hidden=!open;const pa=Cl.admin?dpAlerts():{n:0};$('#nbP').textContent=pa.n;$('#nbP').hidden=!pa.n;if(VIEW=='dp')dpRender();
- if(VIEW=='home')homeRender();if(VIEW=='hist')histRender();if(VIEW=='comp')compRender();if(VIEW=='dash')dashRender();if(VIEW=='cfg')cfgRender();if(VIEW=='prog')prgRender();prgBadge()}
+ if(VIEW=='home')homeRender();if(VIEW=='hist')histRender();if(VIEW=='comp')compRender();if(VIEW=='dash')dashRender();if(VIEW=='cfg')cfgRender();if(VIEW=='prog')prgRender();prgBadge();if(window.NCM)NCM.refresh()}
 function lists(){const cl=[...new Set([...K.map(k=>k.cli),...V.map(v=>v.cli)].filter(Boolean))].sort();
  $('#dl_cli').innerHTML=cl.map(c=>`<option value="${esc(c)}">`).join('');
  const sel=($('#f_cli').value||'').trim().toLowerCase();
@@ -1285,9 +1542,9 @@ function homeRender(){const cer=V.filter(v=>v.est=='cerrada'),m=today().slice(0,
  const avg=a=>{const s=a.filter(v=>v.score!=null);return s.length?Math.round(s.reduce((x,v)=>x+v.score,0)/s.length)+'%':'—'};
  const comp=allComp(),open=comp.filter(c=>c.e!='Cerrado'),late=open.filter(isLate),bor=V.filter(v=>v.est=='borrador');
  $('#hCount').textContent=cer.length?`${cer.length} actas registradas.`:'';
- const sinV=sinVisita();
+ const sinV=sinVisita();const ncL=window.NCM?NCM.lateCount():0;
  $('#homeK').innerHTML=kc('fa-clipboard-check','Inspecciones este mes',mes.length,'#0f172a')+kc('fa-broom','Cumplimiento promedio del mes',avg(mes),'#059669')+kc('fa-list-check','Compromisos abiertos',open.length,'#f97316')+kc('fa-clock','Compromisos vencidos',late.length,'#e11d48')+kc('fa-triangle-exclamation','Deficientes o críticas del mes',mes.filter(v=>v.cal=='Deficiente'||v.cal=='Critico').length,'#e11d48')+(K.length?kc('fa-building-circle-exclamation',`Centros sin visita (${FREQ()} días)`,sinV.length+' de '+K.length,'#4f46e5'):'');
- let al='';if(late.length)al+=`<div class="al r"><i class="fa-solid fa-triangle-exclamation"></i><span><b>${late.length} compromiso${late.length>1?'s':''} vencido${late.length>1?'s':''}.</b> El más antiguo vencía el ${fD(late.map(c=>c.f).sort()[0])}.</span><button class="btn s" data-go="comp">Revisar</button></div>`;
+ let al='';if(ncL)al+=`<div class="al r"><i class="fa-solid fa-triangle-exclamation"></i><span><b>${ncL} tarea${ncL>1?'s':''} de no conformidades vencida${ncL>1?'s':''}</b> (análisis, acciones o verificación de eficacia).</span><button class="btn s" data-cpgo="seg">Revisar</button></div>`;if(late.length)al+=`<div class="al r"><i class="fa-solid fa-triangle-exclamation"></i><span><b>${late.length} compromiso${late.length>1?'s':''} vencido${late.length>1?'s':''}.</b> El más antiguo vencía el ${fD(late.map(c=>c.f).sort()[0])}.</span><button class="btn s" data-go="comp">Revisar</button></div>`;
  if(Cl.admin){const a=dpAlerts();if(a.reqLate)al+=`<div class="al r"><i class="fa-solid fa-scale-balanced"></i><span><b>${a.reqLate} solicitud${a.reqLate>1?'es':''} de derechos</b> con plazo de respuesta vencido.</span><button class="btn s" data-go="dp">Revisar</button></div>`;
   if(a.br)al+=`<div class="al r"><i class="fa-solid fa-bug"></i><span><b>${a.br} incidente${a.br>1?'s':''} de seguridad</b> sin comunicar dentro de la referencia interna de ${brH()} horas.</span><button class="btn s" data-go="dp">Revisar</button></div>`;
   if(a.reqSoon)al+=`<div class="al w"><i class="fa-solid fa-inbox"></i><span>${a.reqSoon} solicitud${a.reqSoon>1?'es':''} de derechos vence${a.reqSoon>1?'n':''} en 5 días o menos.</span><button class="btn s" data-go="dp">Ver</button></div>`;
@@ -1357,7 +1614,7 @@ function chkRender(){const it=CUR.items,cats=CATS.filter(c=>it.some(i=>i.c==c.k)
   gv.map(i=>`<div class="it s${i.st||'0'}" data-i="${esc(i.id)}"><div class="ih"><div class="itx">${esc(i.t)}${i.k?'<span class="crit">CRÍTICO</span>':''}${i.cu?`<button type="button" class="xdel" data-rm title="Quitar punto"><i class="fa-solid fa-xmark"></i></button>`:''}</div><div class="sgm" role="group" aria-label="Resultado">${[['C','Cumple'],['NC','No cumple'],['NA','N/A']].map(([s,l])=>`<button type="button" data-st="${s}" aria-pressed="${i.st==s}">${l}</button>`).join('')}</div></div>${i.st=='NC'||i.o?`<input class="cmt${i.st=='NC'&&!i.o?' need':''}" data-cmt value="${esc(i.o)}" placeholder="${i.st=='NC'?'Describa el hallazgo (obligatorio)':'Observación'}">`:`<button type="button" class="lk" data-note style="align-self:flex-start;font-size:12px;padding:0"><i class="fa-regular fa-comment"></i> Agregar observación</button>`}${i.st=='NC'?itPh(i):''}</div>`).join('')+'</div></div>'});
  $('#chk').innerHTML=h||'<div class="empty">No hay puntos en este filtro.</div>';
  const done=it.filter(i=>i.st).length;$('#chkTag').textContent=`${done}/${it.length} evaluados`;
- $('#ai_cat').innerHTML=CATS.map(c=>`<option value="${c.k}"${c.k=='ADI'?' selected':''}>${esc(c.n)}</option>`).join('');scoreUpd()}
+ $('#ai_cat').innerHTML=CATS.map(c=>`<option value="${c.k}"${c.k=='ADI'?' selected':''}>${esc(c.n)}</option>`).join('');scoreUpd();if(CUR)cmpRender()}
 function itPh(i){const ph=CUR.fotos.map((f,n)=>({f,n})).filter(x=>x.f.it==i.id);return`<div class="iph">${ph.map(x=>`<img src="${x.f.data}" alt="Foto ${x.n+1}" title="Foto ${x.n+1}">`).join('')}<button type="button" class="btn s cam" data-iph${CUR.fotos.length>=MAXF?' disabled':''}><i class="fa-solid fa-camera"></i>${ph.length?'Otra foto':'Foto del hallazgo'}${i.k&&!ph.length?' (recomendada)':''}</button></div>`}
 let PHIT=null;
 $('#f_iph').onchange=async e=>{const f=e.target.files[0];e.target.value='';const i=CUR&&CUR.items.find(x=>x.id==PHIT);if(!f||!i)return;if(CUR.fotos.length>=MAXF){toast(`Máximo ${MAXF} fotografías por acta`);return}
@@ -1385,8 +1642,9 @@ function scoreUpd(){if(!CUR)return;const r=calc(CUR.items);const col=r.cal?CALC[
  $('#bPct').textContent='Cumplimiento '+(r.score==null?'—':r.score+'%');$('#bPend').textContent=r.p?`${r.p} punto${r.p>1?'s':''} sin evaluar`:'Lista completa'}
 
 /* Compromisos del formulario */
+const trunc2=(s,n)=>{s=String(s||'');return s.length>n?s.slice(0,n-1)+'…':s};
 function cmpRender(){const b=$('#cmpB');$('#cmpTag').textContent=CUR.cmp.length;
- b.innerHTML=CUR.cmp.length?CUR.cmp.map((c,n)=>`<tr data-n="${n}"><td><input class="inp" data-k="a" value="${esc(c.a)}" placeholder="Ej: Reponer dispensador de jabón del baño de damas"></td><td><input class="inp" data-k="r" value="${esc(c.r)}" placeholder="Nombre o cargo"></td><td><input class="inp" type="date" data-k="f" value="${esc(c.f)}"></td><td><button type="button" class="xdel" data-cx2 title="Quitar"><i class="fa-solid fa-trash-can"></i></button></td></tr>`).join(''):`<tr><td colspan="4"><div class="empty" style="padding:12px">Sin compromisos. Si hay puntos no cumplidos debe registrar al menos uno.</div></td></tr>`}
+ b.innerHTML=CUR.cmp.length?CUR.cmp.map((c,n)=>`<tr data-n="${n}"><td><input class="inp" data-k="a" value="${esc(c.a)}" placeholder="Ej: Reponer dispensador de jabón del baño de damas"></td><td><select class="inp" data-k="src" aria-label="Punto No cumple al que responde"><option value="">—</option>${CUR.items.filter(i=>i.st=='NC').map(i=>`<option value="${esc(i.id)}"${c.src==i.id?' selected':''}>${esc(trunc2(i.t,48))}</option>`).join('')}</select></td><td><input class="inp" data-k="r" value="${esc(c.r)}" placeholder="Nombre o cargo"></td><td><input class="inp" type="date" data-k="f" value="${esc(c.f)}"></td><td><button type="button" class="xdel" data-cx2 title="Quitar"><i class="fa-solid fa-trash-can"></i></button></td></tr>`).join(''):`<tr><td colspan="5"><div class="empty" style="padding:12px">Sin compromisos. Si hay puntos no cumplidos debe registrar al menos uno.</div></td></tr>`}
 $('#cmpB').addEventListener('input',e=>{const tr=e.target.closest('tr[data-n]');if(!tr)return;CUR.cmp[+tr.dataset.n][e.target.dataset.k]=e.target.value;e.target.classList.remove('bad');touch()});
 $('#cmpB').addEventListener('click',e=>{if(e.target.closest('[data-cx2]')){CUR.cmp.splice(+e.target.closest('tr').dataset.n,1);cmpRender();touch()}});
 $('#cmpAdd').onclick=()=>{CUR.cmp.push({id:uid(),a:'',r:'',f:'',e:'Abierto'});cmpRender();touch();const l=$$('#cmpB tr');l[l.length-1].querySelector('input').focus()};
@@ -1445,14 +1703,14 @@ function commit(est){if(!ready())return false;readForm();const r=calc(CUR.items)
  const fotos=CUR.fotos||[];const rec={...JSON.parse(JSON.stringify(CUR)),folio:CUR.folio||folioFor(CUR),est,score:r.score,cal:r.cal,nc:r.nc,cnc:r.cnc,nf2:CUR.fotosPend?(prev?prev.nf2||0:0):fotos.length,phx:CUR.fotosPend?(prev?prev.phx||{}:{}):fotos.reduce((m,f,n)=>{if(f.it)(m[f.it]=m[f.it]||[]).push(n+1);return m},{}),cod:'FO-CAL-09',ver:BR.ver||'',upd:new Date().toISOString(),by:CUR.by||Cl.meId||'local',log:[...(CUR.log||[]),{at:new Date().toISOString(),ev:est=='cerrada'?'Acta finalizada':'Borrador guardado',by:Cl.meId||''}].slice(-30)};
  if(rec.pre!=='')rec.pre=+rec.pre;if(rec.pro!=='')rec.pro=+rec.pro;
  delete rec.fotos;delete rec.fotosPend;rec.cmp=rec.cmp.map(c=>({...c,e:c.e||'Abierto'}));
- put('v',rec);if(est=='cerrada')prgLink(rec);if(!CUR.fotosPend)putFotos(rec.id,JSON.parse(JSON.stringify(fotos)),prevN);
+ put('v',rec);if(est=='cerrada')prgLink(rec);window._ncNew=0;if(est=='cerrada'&&window.NCM){try{window._ncNew=NCM.fromActa(rec,CUR.fotosPend?[]:fotos).length}catch(e){console.error(e)}}if(!CUR.fotosPend)putFotos(rec.id,JSON.parse(JSON.stringify(fotos)),prevN);
  const s=rec.sup&&rec.sup.toLowerCase();if(s&&!S.some(x=>x.n.toLowerCase()==s)&&Cl.admin)put('s',{id:uid(),n:rec.sup,r:rec.rut&&rutOk(rec.rut)?rutFmt(rec.rut):''});
  const ki=rec.ins.toLowerCase(),kc2=rec.cli.toLowerCase();if(rec.ins&&!K.some(x=>x.ins.toLowerCase()==ki&&x.cli.toLowerCase()==kc2)&&Cl.admin)put('k',{id:uid(),cli:rec.cli,ins:rec.ins,con:rec.con,car:rec.cca});
  try{localStorage.removeItem(LK.d)}catch(e){}dirty=false;return rec}
 $('#bDraft').onclick=()=>{const r=commit('borrador');if(r){CUR.folio=r.folio;CUR.upd=r.upd;CUR.by=r.by;CUR.log=r.log;$('#fFolio').textContent=r.folio;$('#fUpd').textContent=fDT(r.upd);toast('Borrador guardado: puede continuarlo desde el historial')}};
 $('#bFin').onclick=()=>{readForm();const E=validate();showErr(E);if(E.length)return;const r=calc(CUR.items);
  const sinF=CUR.items.filter(i=>i.st=='NC'&&i.k&&!CUR.fotos.some(f=>f.it==i.id)).length;
- ask('Finalizar acta',`Se cerrará el acta con ${r.score}% de cumplimiento (${CALN[r.cal]}).${sinF?` Atención: ${sinF} hallazgo${sinF>1?'s':''} crítico${sinF>1?'s':''} sin foto asociada.`:''} Después de finalizada no se puede editar; solo se actualiza el estado de los compromisos.`,()=>{const rec=commit('cerrada');if(!rec)return;CUR=null;toast('Acta '+rec.folio+' finalizada y registrada');go('hist');openActa(rec.id)},'Finalizar acta')};
+ ask('Finalizar acta',`Se cerrará el acta con ${r.score}% de cumplimiento (${CALN[r.cal]}).${sinF?` Atención: ${sinF} hallazgo${sinF>1?'s':''} crítico${sinF>1?'s':''} sin foto asociada.`:''} Después de finalizada no se puede editar; solo se actualiza el estado de los compromisos.${r.nc?` Se crearán ${r.nc} no conformidad${r.nc>1?'es':''} (una por cada punto No cumple) para su análisis de causa y acción correctiva.`:''}`,()=>{const rec=commit('cerrada');if(!rec)return;CUR=null;const k=window._ncNew||0;toast('Acta '+rec.folio+' finalizada y registrada'+(k?` · ${k} no conformidad${k>1?'es':''} creada${k>1?'s':''} en Compromisos y NC`:''));go('hist');openActa(rec.id)},'Finalizar acta')};
 $('#bDisc').onclick=()=>ask('Descartar inspección','Se borrarán los datos, fotos y firmas no guardados de esta inspección. Lo ya guardado como borrador se mantiene en el historial.',()=>{try{localStorage.removeItem(LK.d)}catch(e){}CUR=null;dirty=false;go('home');toast('Inspección descartada')},'Descartar',true);
 
 /* ---------- Historial ---------- */
@@ -1479,7 +1737,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-op],[data-
 async function openActa(id){const v=V.find(x=>x.id==id);if(!v)return;
  await resolveNames((v.log||[]).map(l=>l.by));$('#mT').textContent='Acta '+v.folio+(v.hold?' · bloqueada':'');$('#mS').textContent=`${'FO-CAL-09'+(v.ver?' v'+v.ver:'')+' · '}${v.cli} · ${v.ins} · ${fD(v.fec)} ${v.hor||''}`;
  const r=calc(v.items),cov=v.pro?Math.round(100*(+v.pre||0)/v.pro)+'% ('+(v.pre||0)+' de '+v.pro+')':'—';
- const grp=CATS.filter(c=>(v.items||[]).some(i=>i.c==c.k)).map(c=>`<tr><td colspan="3" class="grp-row">${esc(c.n)}</td></tr>`+(v.items||[]).filter(i=>i.c==c.k).map(i=>`<tr><td>${esc(i.t)}${i.k?'<span class="crit">CRÍTICO</span>':''}</td><td class="r-${i.st}" style="white-space:nowrap">${i.st=='C'?'Cumple':i.st=='NC'?'No cumple':i.st=='NA'?'N/A':'—'}</td><td class="sm">${esc(i.o||'')}${(v.phx||{})[i.id]?` <b style="color:var(--int-fg)"><i class="fa-solid fa-camera"></i> Foto ${v.phx[i.id].join(', ')}</b>`:''}</td></tr>`).join('')).join('');
+ const grp=CATS.filter(c=>(v.items||[]).some(i=>i.c==c.k)).map(c=>`<tr><td colspan="3" class="grp-row">${esc(c.n)}</td></tr>`+(v.items||[]).filter(i=>i.c==c.k).map(i=>`<tr><td>${esc(i.t)}${i.k?'<span class="crit">CRÍTICO</span>':''}</td><td class="r-${i.st}" style="white-space:nowrap">${i.st=='C'?'Cumple':i.st=='NC'?'No cumple':i.st=='NA'?'N/A':'—'}</td><td class="sm">${i.st=='NC'?ncChip(v.id,i.id)+' ':''}${esc(i.o||'')}${(v.phx||{})[i.id]?` <b style="color:var(--int-fg)"><i class="fa-solid fa-camera"></i> Foto ${v.phx[i.id].join(', ')}</b>`:''}</td></tr>`).join('')).join('');
  $('#mB').innerHTML=`<div class="gc-wm-host" style="display:flex;flex-direction:column;gap:14px"><img class="gc-wm" src="${GCM}" alt=""><div class="dl">${[['Cliente',v.cli],['Instalación',v.ins],['Sector',v.sec],['Fecha y hora',fD(v.fec)+' '+(v.hor||'')],['Tipo de inspección',v.tip],['Turno',v.tur],['Supervisor',v.sup+(v.rut?' · '+(Cl.admin?v.rut:mrut(v.rut)):'')],['Contacto cliente',v.con+(v.cca?' · '+v.cca:'')],['Cobertura de dotación',cov]].map(([a,b])=>`<div><span>${a}</span><b>${esc(b||'—')}</b></div>`).join('')}</div>
  <div class="ms" style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><b style="font-family:var(--font-display);font-size:30px;color:${pctTx(v.score)}" class="num">${v.score==null?'—':v.score+'%'}</b>${calPill(v.cal,'big2')}<div class="cnt"><span>Cumple <b>${r.c}</b></span><span>No cumple <b>${r.nc}</b></span><span>N/A <b>${r.na}</b></span>${r.cnc?`<span>Críticos no cumplidos <b>${r.cnc}</b></span>`:''}</div></div>
  <div class="ms"><h4><i class="fa-solid fa-layer-group"></i>Cumplimiento por área</h4>${areaBreak(v.items).map(([n,p,x])=>hbar(n,p,100,pctCol(p),p+'%'+(x.nc?' · '+x.nc+' NC':''))).join('')||'<span class="sm mu">—</span>'}</div>
@@ -1507,7 +1765,7 @@ let CF='open';
 function compRender(){const all=allComp(),open=all.filter(c=>c.e!='Cerrado'),late=open.filter(isLate),cls=all.filter(c=>c.e=='Cerrado');
  $('#cf').innerHTML=[['open','Abiertos',open.length],['late','Vencidos',late.length],['closed','Cerrados',cls.length],['all','Todos',all.length]].map(([k,n,c])=>`<button class="chip${CF==k?' on':''}" data-cf="${k}">${n} <span class="c">${c}</span></button>`).join('');
  const a=(CF=='open'?open:CF=='late'?late:CF=='closed'?cls:all).sort((x,y)=>(x.f||'9').localeCompare(y.f||'9'));
- $('#cB').innerHTML=a.length?a.map(c=>{const n=c.id?c.v.cmp.findIndex(x=>x.id==c.id):-1;const idx=n<0?c.v.cmp.findIndex(x=>x.a==c.a&&x.f==c.f):n;return`<tr><td style="min-width:220px">${esc(c.a)}</td><td><b>${esc(c.v.cli)}</b><div class="sm mu">${esc(c.v.ins)}</div></td><td>${esc(c.r||'—')}</td><td class="num${isLate(c)?' late':''}">${fD(c.f)}${isLate(c)?'<div class="sm">Vencido</div>':''}</td><td><button class="lk" data-op="${c.v.id}">${esc(c.v.folio)}</button></td><td>${estSel(c.v.id,idx,c)}</td></tr>`}).join(''):`<tr><td colspan="6"><div class="empty"><i class="fa-solid fa-circle-check"></i>${all.length?'No hay compromisos en este filtro.':'Los compromisos de las actas finalizadas aparecerán aquí para su seguimiento.'}</div></td></tr>`}
+ $('#cB').innerHTML=a.length?a.map(c=>{const n=c.id?c.v.cmp.findIndex(x=>x.id==c.id):-1;const idx=n<0?c.v.cmp.findIndex(x=>x.a==c.a&&x.f==c.f):n;return`<tr><td style="min-width:220px">${esc(c.a)}</td><td><b>${esc(c.v.cli)}</b><div class="sm mu">${esc(c.v.ins)}</div></td><td>${esc(c.r||'—')}</td><td class="num${isLate(c)?' late':''}">${fD(c.f)}${isLate(c)?'<div class="sm">Vencido</div>':''}</td><td><button class="lk" data-op="${c.v.id}">${esc(c.v.folio)}</button>${ncChip(c.v.id,c.src)}</td><td>${estSel(c.v.id,idx,c)}</td></tr>`}).join(''):`<tr><td colspan="6"><div class="empty"><i class="fa-solid fa-circle-check"></i>${all.length?'No hay compromisos en este filtro.':'Los compromisos de las actas finalizadas aparecerán aquí para su seguimiento.'}</div></td></tr>`}
 $('#cf').addEventListener('click',e=>{const b=e.target.closest('[data-cf]');if(b){CF=b.dataset.cf;compRender()}});
 
 /* ---------- Indicadores ---------- */
@@ -1745,10 +2003,10 @@ $('#xXls').onclick=async()=>{const a=V.filter(v=>v.est=='cerrada'&&!v.hold);if(!
  const v6=a.flatMap(v=>areaBreak(v.items).map(([n,p,x])=>({Folio:v.folio,Fecha:v.fec,Cliente:v.cli,'Instalación':v.ins,Supervisor:v.sup,'Área':n,'Cumplimiento %':p,'No cumple':x.nc})));
  const wb=XLSX.utils.book_new();[[v1,'Visitas'],[v6,'Por área'],[v4,'Por centro'],[v5,'Por supervisor'],[v2,'Hallazgos'],[v3,'Compromisos']].forEach(([d,n])=>{const ws=XLSX.utils.json_to_sheet(d.length?d:[{'Sin datos':''}]);ws['!cols']=Object.keys(d[0]||{a:1}).map(k=>({wch:Math.min(50,Math.max(10,k.length+2,...d.slice(0,200).map(r=>String(r[k]??'').length)))}));XLSX.utils.book_append_sheet(wb,ws,n)});
  const out=XLSX.write(wb,{bookType:'xlsx',type:'array'});await save(`Inspeccion_Servicio_${today()}.xlsx`,new Blob([out],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}))&&(logAcc('Exportación a Excel',`${a.length} actas`),toast('Excel generado'))};
-$('#bkE').onclick=async()=>{if(!Cl.admin){toast('El respaldo completo está reservado al propietario y editores');return}toast('Preparando respaldo…');const fotos={};for(const v of V)if(v.nf2)fotos[v.id]=await getFotos(v.id);
- await save(`Respaldo_Inspeccion_Servicio_${today()}.json`,JSON.stringify({app:'supervision-aseo',ver:3,fecha:new Date().toISOString(),visitas:V,fotos,clientes:K,supervisores:S,marca:BR,privacidad:PR,solicitudes:ARC,brechas:BRE,programa:PRG}),'application/json')&&logAcc('Respaldo completo descargado',`${V.length} actas`)};
+$('#bkE').onclick=async()=>{if(!Cl.admin){toast('El respaldo completo está reservado al propietario y editores');return}toast('Preparando respaldo…');const fotos={};for(const v of V)if(v.nf2)fotos[v.id]=await getFotos(v.id);const ncs=window.NCM?NCM.all():[],ncfotos={};for(const n of ncs)if(n.nf)ncfotos[n.id]=await NCM.getFotos(n.id);
+ await save(`Respaldo_Inspeccion_Servicio_${today()}.json`,JSON.stringify({app:'supervision-aseo',ver:3,fecha:new Date().toISOString(),visitas:V,fotos,clientes:K,supervisores:S,marca:BR,privacidad:PR,solicitudes:ARC,brechas:BRE,programa:PRG,nc:ncs,ncfotos}),'application/json')&&logAcc('Respaldo completo descargado',`${V.length} actas · ${ncs.length} NC`)};
 $('#bkI').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f||!ready())return;if(!Cl.admin){toast('Restaurar respaldos está reservado al propietario y editores');return}try{const d=JSON.parse(await f.text());if(!d||!Array.isArray(d.visitas))throw 0;let n=0;
- (d.programa||[]).forEach(p=>{if(p&&p.id&&!PRG.some(x=>x.id==p.id))put('pv',p)});
+ (d.programa||[]).forEach(p=>{if(p&&p.id&&!PRG.some(x=>x.id==p.id))put('pv',p)});if(window.NCM&&Array.isArray(d.nc))NCM.restore(d.nc,d.ncfotos);
  d.visitas.forEach(v=>{if(v&&v.id&&!V.some(x=>x.id==v.id)){put('v',v);if(d.fotos&&d.fotos[v.id])putFotos(v.id,d.fotos[v.id],0);n++}});
  (d.clientes||[]).forEach(k=>{if(k&&k.id&&!K.some(x=>x.id==k.id))put('k',k)});(d.supervisores||[]).forEach(s=>{if(s&&s.id&&!S.some(x=>x.id==s.id))put('s',s)});
  if(d.marca&&!BR.logo&&!BR.empresa)setBrand(d.marca);(d.solicitudes||[]).forEach(a=>{if(a&&a.id&&!ARC.some(x=>x.id==a.id))put('a',a)});(d.brechas||[]).forEach(b=>{if(b&&b.id&&!BRE.some(x=>x.id==b.id))put('b2',b)});if(d.privacidad&&!PR.po&&!PR.pc)setPriv(d.privacidad);sortV();refreshAll();toast(`Respaldo restaurado: ${n} acta${n==1?'':'s'} nueva${n==1?'':'s'}`)}catch(er){toast('El archivo no es un respaldo válido de esta aplicación')}};
@@ -1810,7 +2068,7 @@ const brH=()=>Math.max(1,Math.min(720,Math.round(+PR.brH||72)));
 const privOwner=()=>PR.po||'Larraín Empresa de Servicios SpA',privContact=()=>PR.pc||'el Departamento de Calidad de la empresa';
 const nameOf=k=>!k?'—':k=='local'?'Este equipo':/^u_/.test(k)?(NAMES[k]||'Usuario'):k;
 async function resolveNames(ids){const q=[...new Set(ids)].filter(k=>k&&/^u_/.test(k)&&!(k in NAMES));if(!q.length||!Cl.user)return;q.forEach(k=>NAMES[k]='');try{const ps=await Cl.user.profiles(q);q.forEach(k=>NAMES[k]=(ps&&ps[k]&&ps[k].name)||'')}catch(e){}}
-function privText(){return`Aviso de privacidad (Ley N° 21.719). Responsable: ${privOwner()}. Finalidad: controlar la calidad del servicio de aseo contratado, documentar la visita de supervisión y dar seguimiento a los compromisos acordados con el cliente. Datos tratados: nombre, RUT y firma del supervisor; nombre, cargo y firma del encargado del cliente; fotografías de las áreas inspeccionadas. Base de licitud: ejecución del contrato de prestación de servicios con el cliente, relación laboral con el supervisor e interés legítimo en controlar la calidad del servicio. Conservación: ${retY()} años desde la visita. Destinatarios: el cliente recibe esta acta con el RUT enmascarado; no se comunican a otros terceros salvo obligación legal. Se almacenan en una plataforma tecnológica contratada (encargado de tratamiento) cuyos servidores podrían estar fuera de Chile. Puede ejercer sus derechos de acceso, rectificación, supresión, oposición, portabilidad y bloqueo escribiendo a ${privContact()}${PR.pd?' (delegado de protección de datos: '+PR.pd+')':''}, y reclamar ante la Agencia de Protección de Datos Personales.`}
+function privText(){return`Aviso de privacidad (Ley N° 21.719). Responsable: ${privOwner()}. Finalidad: controlar la calidad del servicio de aseo contratado, documentar la visita de supervisión, dar seguimiento a los compromisos acordados con el cliente y gestionar las no conformidades y acciones correctivas que resulten (ISO 9001:2015, 10.2). Datos tratados: nombre, RUT y firma del supervisor; nombre, cargo y firma del encargado del cliente; fotografías de las áreas inspeccionadas. Base de licitud: ejecución del contrato de prestación de servicios con el cliente, relación laboral con el supervisor e interés legítimo en controlar la calidad del servicio. Conservación: ${retY()} años desde la visita. Destinatarios: el cliente recibe esta acta con el RUT enmascarado; no se comunican a otros terceros salvo obligación legal. Se almacenan en una plataforma tecnológica contratada (encargado de tratamiento) cuyos servidores podrían estar fuera de Chile. Puede ejercer sus derechos de acceso, rectificación, supresión, oposición, portabilidad y bloqueo escribiendo a ${privContact()}${PR.pd?' (delegado de protección de datos: '+PR.pd+')':''}, y reclamar ante la Agencia de Protección de Datos Personales.`}
 function openPriv(){const o=esc(privOwner()),c=esc(privContact());
  $('#mT').textContent='Aviso de privacidad';$('#mS').textContent='Ley N° 21.719 · Inspección de Servicio';
  $('#mB').innerHTML=`<div class="ms pvx">
@@ -1906,7 +2164,7 @@ async function pdfPreview(v,blob,pages){PV={v,blob};const box=$('#pvB'),dl=$('#p
    const c=document.createElement('canvas');c.width=Math.floor(vp.width);c.height=Math.floor(vp.height);c.style.width=Math.floor(base.width*sc)+'px';c.setAttribute('aria-label','Página '+n);box.appendChild(c);
    await pg.render({canvasContext:c.getContext('2d'),viewport:vp}).promise}}
  catch(e){console.error(e);box.innerHTML='<div class="empty"><i class="fa-solid fa-file-pdf"></i>No se pudo mostrar la vista previa en este equipo, pero el PDF está listo. Puede descargarlo igual.</div>'}}
-$('#pvD').onclick=async()=>{if(!PV)return;const b=$('#pvD');b.disabled=true;const ok=await save(`Acta_${PV.v.folio}.pdf`,PV.blob,'application/pdf');b.disabled=false;if(ok){logAcc('PDF de acta descargado',PV.v.folio+' · '+PV.v.cli)}if(ok)toast('PDF del acta '+PV.v.folio+' descargado')};
+$('#pvD').onclick=async()=>{if(!PV)return;const b=$('#pvD');b.disabled=true;const P0=PV,ok=await save(P0.name||`Acta_${P0.v.folio}.pdf`,P0.blob,'application/pdf');b.disabled=false;if(ok){if(P0.log)logAcc(P0.log[0],P0.log[1]);else logAcc('PDF de acta descargado',P0.v.folio+' · '+P0.v.cli);toast(P0.msg||'PDF del acta '+P0.v.folio+' descargado')}};
 $('#pv').addEventListener('click',e=>{if(e.target.closest('[data-pvx]')||e.target.id=='pv'){$('#pv').hidden=true;PV=null}});
 
 /* ---------- Ejemplo ---------- */
@@ -1921,7 +2179,7 @@ function exampleData(){const c=blank();const d=new Date(),lim=n=>{const x=new Da
   obs:'Recorrido junto a la jefa de servicios generales. Baños y hall en buen estado general. Se detecta falta de jabón en baño de damas del piso 2 y un bidón de desengrasante sin rótulo en la bodega. Falta un auxiliar por licencia médica; se reasignaron tareas dentro del turno. La clienta destaca la limpieza de vidrios del acceso.'});
  const st={c1:['NA',''],c2:['NA',''],c3:['NA',''],h2:['NC','Dispensador de jabón vacío en baño de damas, piso 2'],q2:['NC','Bidón de 5 L de desengrasante sin etiqueta en bodega'],a4:['NA',''],p2:['NC','Registro de asistencia sin firma de salida del día anterior'],a3:['C','Vidrios del acceso impecables, destacado por la clienta']};
  c.items.forEach(i=>{const s=st[i.id];if(s){i.st=s[0];i.o=s[1]}else i.st='C'});
- c.cmp=[{id:uid(),a:'Reponer jabón y revisar dispensadores de todos los baños del piso 2',r:'Ana María Rojas',f:lim(1),e:'Abierto'},{id:uid(),a:'Rotular el bidón de desengrasante y verificar rótulos de todos los envases de la bodega',r:'Auxiliar encargado de bodega',f:lim(2),e:'Abierto'},{id:uid(),a:'Reforzar con el equipo el registro de asistencia de entrada y salida',r:'Ana María Rojas',f:lim(5),e:'Abierto'}];
+ c.cmp=[{id:uid(),src:'h2',a:'Reponer jabón y revisar dispensadores de todos los baños del piso 2',r:'Ana María Rojas',f:lim(1),e:'Abierto'},{id:uid(),src:'q2',a:'Rotular el bidón de desengrasante y verificar rótulos de todos los envases de la bodega',r:'Auxiliar encargado de bodega',f:lim(2),e:'Abierto'},{id:uid(),src:'p2',a:'Reforzar con el equipo el registro de asistencia de entrada y salida',r:'Ana María Rojas',f:lim(5),e:'Abierto'}];
  c.fotos=[{data:fakePhoto('Foto de ejemplo 1','Dispensador de jabón vacío · baño damas piso 2','#557079','#0B2E3D'),cap:'Hallazgo: Dispensadores con jabón, papel higiénico y toalla de papel · Dispensador de jabón vacío en baño de damas, piso 2',it:'h2'},{data:fakePhoto('Foto de ejemplo 2','Bidón sin rótulo · bodega de aseo','#0E7C86','#13394A'),cap:'Hallazgo: Envases rotulados · Bidón de 5 L de desengrasante sin etiqueta en bodega',it:'q2'}];
  c.fs=fakeSig(1);c.fc=fakeSig(2);return c}
 function loadExample(){const doIt=()=>{loadForm(exampleData());dirty=true;go('form');toast('Ejemplo cargado: no se guarda hasta que usted lo guarde o finalice')};
@@ -2127,6 +2385,413 @@ async function copyTxt(s,ok){try{await navigator.clipboard.writeText(s);toast(ok
 addEventListener('beforeunload',e=>{if(dirty&&CUR){readForm();lsSet(LK.d,{t:new Date().toISOString(),c:CUR})}});
 brandApply();homeRender();initStore();
 </script>
+<script>
+/* ===== No conformidades y acciones correctivas (ISO 9001:2015, 10.2), integrado en Compromisos =====
+   Cada punto No cumple de un acta finalizada crea una NC enlazada al acta. Datos: colección "nc" y fotos en "ncfotos". */
+(function(){'use strict';
+const trunc=(s,n)=>{s=String(s||'');return s.length>n?s.slice(0,n-1)+'…':s};
+function wrap(s,n){const o=[];let l='';String(s||'').split(/\s+/).filter(Boolean).forEach(x=>{if(l&&(l+' '+x).length>n){o.push(l);l=x}else l=l?l+' '+x:x});if(l)o.push(l);return o}
+const uniq=a=>[...new Set(a.filter(Boolean))].sort((x,y)=>x.localeCompare(y));
+function opts(sel,arr,first,keep){const e=$(sel),cur=keep??e.value;e.innerHTML=(first?`<option value="">${first}</option>`:'')+arr.map(x=>{const[v,l]=Array.isArray(x)?x:[x,x];return`<option value="${esc(v)}"${v==cur?' selected':''}>${esc(l)}</option>`}).join('');if(cur&&![...e.options].some(o=>o.value==cur)){e.insertAdjacentHTML('beforeend',`<option value="${esc(cur)}" selected>${esc(cur)}</option>`)}}
+function ask(t,x,ok,lbl='Aceptar',danger,inp){$('#cT').textContent=t;$('#cX').textContent=x;const b=$('#cOk');b.textContent=lbl;b.className='btn '+(danger?'d':'p');const ci=$('#cIn');ci.hidden=!inp;ci.value='';ci.placeholder=inp||'';ci.classList.remove('bad');$('#cfm').hidden=false;if(inp)setTimeout(()=>ci.focus(),50);
+ $$('#cfm [data-cx]').forEach(c=>c.onclick=()=>{$('#cfm').hidden=true});
+ b.onclick=()=>{if(inp&&!ci.value.trim()){ci.classList.add('bad');ci.focus();return}$('#cfm').hidden=true;ok(ci.value.trim())}}
+function kc(icon,label,val,tone,sub,st){return`<div class="gc-kpi${st=='alert'?' gc-kpi--alert':st=='warn'?' gc-kpi--warn':''}"><span><i class="fa-solid ${icon}"></i>${label}</span><b class="num">${val}</b>${sub?`<small>${sub}</small>`:''}</div>`}
+
+/* ---------- Catálogos ---------- */
+const ORIG=['Inspección de servicio','Auditoría interna','Auditoría externa o de certificación','Auditoría o exigencia del cliente','Reclamo del cliente','Revisión por la dirección','Seguimiento de indicadores','Evaluación de proveedores','Reporte del personal','Otro'];
+const TIPOS=[['Mayor','NC mayor','int'],['Menor','NC menor','imp'],['Obs','Observación','mod'],['OM','Oportunidad de mejora','info']];
+const tipoN=k=>(TIPOS.find(t=>t[0]==k)||[0,k||'—'])[1],tipoT=k=>(TIPOS.find(t=>t[0]==k)||[0,0,'na'])[2],tipoC=k=>`var(--${tipoT(k)}-solid)`;
+const tpPill=k=>`<span class="tp tp-${tipoT(k)}">${esc(tipoN(k))}</span>`;
+const PROC_DEF=['Servicio de aseo','Aseo industrial y especializado','Supervisión y operaciones','Bodega e insumos','Compras y proveedores','Recursos humanos y capacitación','Comercial y atención al cliente','Seguridad y salud en el trabajo','Dirección y SGC'];
+const M6=[['MO','Mano de obra','fa-people-group'],['ME','Método','fa-list-ol'],['MA','Materiales','fa-flask'],['MQ','Maquinaria y equipos','fa-gears'],['MD','Medio ambiente','fa-cloud-sun'],['MI','Medición','fa-ruler']];
+const ATIPO=['Correctiva','Corrección','Mejora'],AST=['Pendiente','En curso','Implementada'];
+const STG={an:['Análisis de causa','mod'],pl:['Plan de acción','imp'],im:['Implementación','info'],ve:['Verificación de eficacia','ve'],ce:['Cerrada','tol'],nu:['Anulada','na']};
+const stPill=s=>`<span class="pl pl-${STG[s][1]}"><i class="dot"></i>${STG[s][0]}</span>`;
+const STEPS=[['re','Registro'],['an','Análisis'],['pl','Plan'],['im','Implementación'],['ve','Verificación'],['ce','Cierre']];
+/* Proceso sugerido según el área del punto de la lista de chequeo */
+const PROC_CAT={QUI:'Bodega e insumos',SEG:'Seguridad y salud en el trabajo',PER:'Supervisión y operaciones'};
+
+/* ---------- Almacenamiento (misma base compartida de la app) ---------- */
+const LKN={n:'supaseo_v3_nc',f:'supaseo_v3_ncfotos',d:'supaseo_v3_ncdraft'};
+let N=[],started=false;const FOT={};
+const sortN=()=>N.sort((a,b)=>(b.fec||'').localeCompare(a.fec||'')||(b.cod||'').localeCompare(a.cod||''));
+const lsDel=k=>{try{localStorage.removeItem(k)}catch(e){}};
+function persist(){if(!lsSet(LKN.n,N))toast('Sin espacio en este equipo: descargue un respaldo')}
+function put(o){const i=N.findIndex(x=>x.id==o.id);i<0?N.unshift(o):N[i]=o;sortN();
+ if(Cl.mode=='cloud')cop(()=>Cl.db.collection('nc').doc(o.id).set(JSON.parse(JSON.stringify(o))));else persist()}
+function delN(id){const i=N.findIndex(x=>x.id==id);if(i>=0)N.splice(i,1);if(Cl.mode=='cloud')cop(()=>Cl.db.collection('nc').doc(id).delete());else persist()}
+function putFotos(id,arr,prevN){FOT[id]=arr;
+ if(Cl.mode=='cloud'){arr.forEach((f,n)=>cop(()=>Cl.db.collection('ncfotos').doc(id+'_'+n).set({nid:id,n,cap:f.cap||'',data:f.data})));for(let n=arr.length;n<(prevN||0);n++)cop(()=>Cl.db.collection('ncfotos').doc(id+'_'+n).delete())}
+ else{const all=lsGet(LKN.f,{});if(arr.length)all[id]=arr;else delete all[id];if(!lsSet(LKN.f,all))toast('Sin espacio para fotos en este equipo: descargue un respaldo')}}
+async function getFotos(id){if(FOT[id])return FOT[id];
+ if(Cl.mode=='cloud'){try{const s=await Cl.db.collection('ncfotos').where('nid','==',id).get();FOT[id]=s.docs.map(d=>d.data()).sort((a,b)=>a.n-b.n).map(f=>({data:f.data,cap:f.cap||''}))}catch(e){return[]}}
+ else FOT[id]=(lsGet(LKN.f,{})[id])||[];return FOT[id]}
+function ncInit(db){if(db){if(started)return;started=true;N=[];db.collection('nc').onSnapshot(s=>{N=s.docs.map(d=>d.data()).filter(x=>x&&x.id);sortN();ncRefresh()},e=>console.error(e));return}
+ if(Cl.mode=='local'||Cl.mode=='connecting'){N=lsGet(LKN.n,[]);sortN();ncRefresh()}}
+
+/* ---------- Reglas del ciclo de la NC ---------- */
+const procs=()=>(Array.isArray(BR.procs)&&BR.procs.length?BR.procs:PROC_DEF);
+const P=()=>({dAn:Math.max(1,+BR.dAn||10),dVer:Math.max(1,+BR.dVer||30),dSoon:Math.max(1,+BR.dSoon||7)});
+const cyc=n=>n.cic||0;
+const curAcc=n=>(n.acc||[]).filter(a=>(a.c||0)==cyc(n));
+function stage(n){if(n.anul)return'nu';if(n.ver&&n.ver.res=='Eficaz')return'ce';if(!String(n.causa||'').trim())return'an';const a=curAcc(n);if(!a.length)return'pl';if(a.some(x=>x.st!='Implementada'))return'im';return've'}
+const isOpen=n=>{const s=stage(n);return s!='ce'&&s!='nu'};
+const dueAn=n=>n.fec?addD(n.fec,P().dAn):'';
+function verDue(n){if(n.ver&&n.ver.fp)return n.ver.fp;const last=curAcc(n).map(x=>x.fi||x.f).filter(Boolean).sort().pop();return last?addD(last,P().dVer):''}
+const aLate=a=>a.st!='Implementada'&&a.f&&a.f<today();
+function pend(n){const s=stage(n),o=[];if(s=='ce'||s=='nu')return o;
+ if(s=='an')o.push({d:dueAn(n),w:'Analizar la causa raíz',r:n.resp});
+ if(s=='pl')o.push({d:dueAn(n),w:'Definir el plan de acción',r:n.resp});
+ curAcc(n).filter(a=>a.st!='Implementada').forEach(a=>o.push({d:a.f,w:'Acción: '+a.a,r:a.r}));
+ if(s=='ve')o.push({d:verDue(n),w:'Verificar la eficacia',r:(n.ver&&n.ver.vr)||n.resp});
+ const t=today(),so=P().dSoon;return o.map(x=>({...x,late:!!x.d&&x.d<t,soon:!!x.d&&x.d>=t&&daysTo(x.d)<=so}))}
+function nextDue(n){const p=pend(n).filter(x=>x.d).sort((a,b)=>a.d.localeCompare(b.d));return p[0]||null}
+function dueTxt(x){if(!x)return'<span class="mu">—</span>';const d=daysTo(x.d);return`<span class="dueb ${x.late?'l':x.soon?'s':''}">${fD(x.d)}</span><div class="sm ${x.late?'late':'mu'}">${x.late?`Vencido hace ${-d} día${d==-1?'':'s'}`:d==0?'Vence hoy':`En ${d} día${d==1?'':'s'}`} · ${esc(trunc(x.w,40))}</div>`}
+function nextCode(fec){const y=(fec||today()).slice(0,4),pre='NC-'+y+'-';const mx=N.filter(n=>(n.cod||'').startsWith(pre)).map(n=>parseInt(n.cod.slice(pre.length))||0).reduce((a,b)=>Math.max(a,b),0);return pre+String(mx+1).padStart(3,'0')}
+const fmtCod=()=>BR.ncCod?BR.ncCod+(BR.ncVer?' v'+BR.ncVer:''):'—';
+
+/* ---------- Creación automática desde el acta ---------- */
+function blank(){return{id:uid(),cod:'',fec:today(),ori:'',tipo:'Menor',proc:'',cli:'',ins:'',ref:'',det:'',resp:'',desc:'',req:'',corr:{a:'',r:'',f:''},met:'5P',why:['','','','',''],ish:{},causa:'',sim:'',acc:[],ver:{},vh:[],cic:0,rie:false,sgc:false,sgcd:'',fotos:[],log:[]}}
+const srcKey=(vid,it)=>vid+'|'+it;
+const ncFor=(vid,it)=>N.find(n=>n.src&&n.src.k==srcKey(vid,it));
+function pendFrom(v){return(v&&v.est=='cerrada'?(v.items||[]).filter(i=>i.st=='NC'&&!ncFor(v.id,i.id)):[])}
+function fromActa(v,fotos){const items=pendFrom(v);if(!items.length)return[];const now=new Date().toISOString(),by=Cl.meId||'',out=[];
+ items.forEach(i=>{const b=blank(),cmp=(v.cmp||[]).find(c=>c.src==i.id),obs=String(i.o||'').trim();
+  Object.assign(b,{fec:v.fec||today(),ori:'Inspección de servicio',tipo:i.k?'Mayor':'Menor',proc:procs().includes(PROC_CAT[i.c])?PROC_CAT[i.c]:(procs().includes('Servicio de aseo')?'Servicio de aseo':procs()[0]),
+   cli:v.cli||'',ins:v.ins||'',ref:'Acta '+v.folio+(v.sec?' · '+v.sec:''),det:v.sup||'',resp:v.sup||'',desc:i.t+(obs?': '+obs:''),
+   req:'Estándar de aseo del servicio (FO-CAL-09) · '+catN(i.c)+(i.k?' · punto crítico':''),corr:cmp?{a:cmp.a||'',r:cmp.r||'',f:cmp.f||''}:{a:'',r:'',f:''},
+   src:{k:srcKey(v.id,i.id),vid:v.id,it:i.id,folio:v.folio}});
+  if(v.ex)b.ex=1;
+  const rec=JSON.parse(JSON.stringify(b));delete rec.fotos;rec.cod=nextCode(rec.fec);rec.st=stage(rec);rec.upd=now;rec.by=by||'local';
+  rec.log=[{at:now,ev:'Creada automáticamente desde el acta '+v.folio+' (punto No cumple)',by}];
+  const ph=(fotos||[]).filter(f=>f.it==i.id).slice(0,4).map(f=>({data:f.data,cap:f.cap||''}));rec.nf=ph.length;
+  put(rec);if(ph.length)putFotos(rec.id,ph,0);out.push(rec)});
+ ncRefresh();return out}
+
+/* ---------- Pestañas de Compromisos ---------- */
+let CP='cmp';
+function cpGo(k){CP=k;$$('#cpT [data-cp]').forEach(b=>b.setAttribute('aria-selected',b.dataset.cp==k));$$('#v-comp .cpp').forEach(p=>p.hidden=p.id!='cp-'+k);
+ if(k=='cmp'&&typeof compRender=='function')compRender();if(k=='reg')regRender();if(k=='seg')segRender();if(k=='dash')dashRender()}
+$('#cpT').addEventListener('click',e=>{const b=e.target.closest('[data-cp]');if(b)cpGo(b.dataset.cp)});
+function ncRefresh(){lists();const op=N.filter(isOpen),late=N.flatMap(pend).filter(x=>x.late).length,pe=N.filter(n=>!n.anul).flatMap(n=>curAcc(n)).filter(a=>a.st!='Implementada').length;
+ const ce=$('#cpN1');if(ce&&typeof allComp=='function')ce.textContent=allComp().filter(c=>c.e!='Cerrado').length;
+ $('#cpN2').textContent=op.length;$('#cpN3').textContent=late||pe;$('#cpN3').classList.toggle('r',!!late);
+ const nb=$('#nbC');if(nb&&typeof allComp=='function'){const t=allComp().filter(c=>c.e!='Cerrado').length+op.length;nb.textContent=t;nb.hidden=!t}
+ if(typeof VIEW!='undefined'&&VIEW=='comp'){if(CP=='reg')regRender();if(CP=='seg')segRender();if(CP=='dash')dashRender()}
+ if(typeof VIEW!='undefined'&&VIEW=='nced'&&CUR)headUpd()}
+function lists(){
+ $('#n_dl_cli').innerHTML=uniq([...K.map(k=>k.cli),...N.map(n=>n.cli)]).map(c=>`<option value="${esc(c)}">`).join('');
+ const cs=nrm($('#n_cli').value);
+ $('#n_dl_ins').innerHTML=uniq([...K.filter(k=>!cs||nrm(k.cli)==cs).map(k=>k.ins),...N.filter(n=>!cs||nrm(n.cli)==cs).map(n=>n.ins)]).map(c=>`<option value="${esc(c)}">`).join('');
+ $('#n_dl_per').innerHTML=uniq(N.flatMap(n=>[n.resp,n.det,n.corr&&n.corr.r,n.ver&&n.ver.vr,...(n.acc||[]).map(a=>a.r)]).concat(S.map(s=>s.n),Cl.me||'')).map(c=>`<option value="${esc(c)}">`).join('');
+ opts('#nro',ORIG,'Todos');opts('#nrp',uniq([...procs(),...N.map(n=>n.proc)]),'Todos');opts('#nrt',TIPOS.map(t=>[t[0],t[1]]),'Todas');
+ opts('#nre',[['open','Abiertas'],...Object.entries(STG).map(([k,v])=>[k,v[0]])],'Todas');
+ opts('#nry',uniq(N.map(n=>(n.fec||'').slice(0,4))).reverse(),'Todos');
+ opts('#ndP',uniq([...procs(),...N.map(n=>n.proc)]),'Todos los procesos');opts('#ndC',uniq(N.map(n=>n.cli)),'Todos los clientes')}
+
+/* ---------- Registro ---------- */
+function rowR(n){const s=stage(n),nd=nextDue(n);
+ return`<tr><td><span class="idb">${esc(n.cod||'—')}</span><div class="sm mu num" style="margin-top:3px">${fD(n.fec)}</div>${tpPill(n.tipo)}${n.hold?' <span class="hold">Bloqueada</span>':''}${n.ex?' <span class="tg">Ejemplo</span>':''}</td>
+ <td style="min-width:220px">${esc(trunc(n.desc,110))}<div class="sm mu">${esc(n.ori||'')}${n.src?` · <button class="lk" data-op="${esc(n.src.vid)}">Acta ${esc(n.src.folio)}</button>`:n.ref?' · '+esc(n.ref):''}</div></td>
+ <td style="min-width:150px"><b class="sm">${esc(n.proc||'—')}</b><div class="sm mu">${esc([n.cli,n.ins].filter(Boolean).join(' · '))}</div></td>
+ <td>${stPill(s)}${n.cic?`<div class="sm late">Reabierta ${n.cic} vez${n.cic>1?'es':''}</div>`:''}</td>
+ <td style="min-width:150px">${s=='ce'?`<span class="sm st-ok">Cerrada el ${fD(n.cierre||(n.ver||{}).fv)}</span>`:s=='nu'?'<span class="mu">—</span>':dueTxt(nd)}</td>
+ <td class="sm">${esc(n.resp||'—')}</td>
+ <td class="ac"><button class="btn s" data-nopen="${n.id}"><i class="fa-solid fa-pen"></i>Abrir</button> <button class="btn s ic" data-npdf="${n.id}" title="Vista previa del PDF" aria-label="Vista previa del PDF"><i class="fa-solid fa-file-pdf"></i></button></td></tr>`}
+function bfRender(){const el=$('#nBf');if(!el)return;const p=V.filter(v=>v.est=='cerrada').reduce((s,v)=>s+pendFrom(v).length,0);
+ el.innerHTML=p&&Cl.admin?`<div class="al w"><i class="fa-solid fa-clock-rotate-left"></i><span><b>${p} punto${p>1?'s':''} No cumple</b> de actas finalizadas no tiene${p>1?'n':''} no conformidad (actas anteriores a este módulo o NC eliminadas).</span><button class="btn s" id="nBfGo">Crear no conformidades</button></div>`:''}
+function regRender(){bfRender();const q=$('#nrq').value.trim().toLowerCase(),e=$('#nre').value,o=$('#nro').value,p=$('#nrp').value,t=$('#nrt').value,y=$('#nry').value;
+ const a=N.filter(n=>{const s=stage(n);return(!q||[n.cod,n.desc,n.cli,n.ins,n.resp,n.ref,n.causa,n.src&&n.src.folio].join(' ').toLowerCase().includes(q))&&(!e||(e=='open'?isOpen(n):s==e))&&(!o||n.ori==o)&&(!p||n.proc==p)&&(!t||n.tipo==t)&&(!y||(n.fec||'').startsWith(y))});
+ $('#nrB').innerHTML=a.length?a.map(rowR).join(''):`<tr><td colspan="7"><div class="empty"><i class="fa-solid fa-folder-open"></i>${N.length?'Ninguna no conformidad coincide con los filtros.':'Aún no hay no conformidades. Se crean solas al finalizar un acta con puntos No cumple; también puede registrar una con <b>Nueva no conformidad</b>.'}</div></td></tr>`}
+['#nrq','#nre','#nro','#nrp','#nrt','#nry'].forEach(s=>$(s).addEventListener('input',regRender));
+document.addEventListener('click',e=>{
+ if(e.target.closest('#nBfGo')){bfRun();return}
+ const t=e.target.closest('[data-nopen],[data-npdf]');if(!t)return;
+ if(t.dataset.nopen){$('#mdl').hidden=true;openNC(t.dataset.nopen,t.dataset.sec)}
+ else if(t.dataset.npdf){const n=N.find(x=>x.id==t.dataset.npdf);if(n)pdfNC(n,t)}});
+async function bfRun(){if(!ready()||!Cl.admin)return;const vs=V.filter(v=>v.est=='cerrada'&&pendFrom(v).length),tot=vs.reduce((s,v)=>s+pendFrom(v).length,0);
+ ask('Crear no conformidades',`Se crearán ${tot} no conformidad${tot>1?'es':''} a partir de ${vs.length} acta${vs.length>1?'s':''} finalizada${vs.length>1?'s':''}, con la foto del hallazgo y el compromiso como corrección inmediata.`,async()=>{let k=0;for(const v of vs){const f=v.nf2?await getFotosActa(v.id):[];k+=fromActa(v,f).length}regRender();toast(`${k} no conformidad${k==1?'':'es'} creada${k==1?'':'s'}`)},'Crear')}
+const getFotosActa=id=>typeof window.getFotos=='function'?window.getFotos(id):Promise.resolve([]);
+function openNC(id,sec){const n=N.find(x=>x.id==id);if(!n)return;const doIt=()=>{loadForm({...n,fotos:[],fotosPend:n.nf?1:0});go('nced');if(sec)setTimeout(()=>{const el=$('#'+sec);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})},80)};
+ if(CUR&&dirty&&CUR.id!=id)ask('Cambios sin guardar','La ficha abierta tiene cambios sin guardar. ¿Descartarlos y abrir esta?',doIt,'Descartar y abrir',true);else doIt()}
+
+/* ---------- Seguimiento ---------- */
+let SF='pend';
+function segRender(){const all=N.filter(n=>!n.anul).flatMap(n=>curAcc(n).map(a=>({a,n}))),t=today(),so=P().dSoon;
+ const pe=all.filter(x=>x.a.st!='Implementada'),la=pe.filter(x=>aLate(x.a)),sn=pe.filter(x=>!aLate(x.a)&&x.a.f&&daysTo(x.a.f)<=so),dn=all.filter(x=>x.a.st=='Implementada');
+ $('#nsf').innerHTML=[['pend','Pendientes',pe.length],['late','Vencidas',la.length],['soon',`Vencen en ${so} días`,sn.length],['done','Implementadas',dn.length],['all','Todas',all.length]].map(([k,n,c])=>`<button class="chip${SF==k?' on':''}" data-nsf="${k}">${n} <span class="c">${c}</span></button>`).join('');
+ const a=(SF=='pend'?pe:SF=='late'?la:SF=='soon'?sn:SF=='done'?dn:all).sort((x,y)=>(x.a.f||'9').localeCompare(y.a.f||'9'));
+ $('#nsB').innerHTML=a.length?a.map(({a,n})=>`<tr><td style="min-width:220px"><span class="tg">${esc(a.t)}</span> ${esc(a.a)}${a.ev?`<div class="sm mu">Evidencia: ${esc(a.ev)}</div>`:''}</td><td><button class="lk" data-nopen="${n.id}" data-sec="ns5">${esc(n.cod)}</button><div class="sm mu">${esc(trunc(n.desc,50))}</div></td><td class="sm">${esc(a.r||'—')}</td><td class="num${aLate(a)?' late':''}">${fD(a.f)}${aLate(a)?`<div class="sm">Vencida hace ${-daysTo(a.f)} días</div>`:''}${a.st=='Implementada'&&a.fi?`<div class="sm ${a.f&&a.fi>a.f?'st-w':'st-ok'}">Implementada ${fD(a.fi)}</div>`:''}</td><td><select class="est ${a.st=='Implementada'?'Cerrado':'Abierto'}" data-nsa="${n.id}|${a.id}" aria-label="Estado de la acción">${AST.map(x=>`<option${x==a.st?' selected':''}>${x}</option>`).join('')}</select></td></tr>`).join(''):`<tr><td colspan="5"><div class="empty"><i class="fa-solid fa-circle-check"></i>${all.length?'No hay acciones en este filtro.':'Las acciones de los planes aparecerán aquí.'}</div></td></tr>`;
+ const vs=N.filter(n=>stage(n)=='ve').sort((x,y)=>(verDue(x)||'9').localeCompare(verDue(y)||'9'));
+ $('#nsV').innerHTML=vs.length?`<div class="tw"><table><thead><tr><th>NC</th><th>Fecha programada</th><th>Verificador</th><th>Criterio</th><th></th></tr></thead><tbody>${vs.map(n=>{const d=verDue(n),l=d&&d<t;return`<tr><td><span class="idb">${esc(n.cod)}</span><div class="sm mu">${esc(trunc(n.desc,60))}</div></td><td class="num${l?' late':''}">${fD(d)}${l?'<div class="sm">Vencida</div>':''}</td><td class="sm">${esc((n.ver||{}).vr||'Sin asignar')}</td><td class="sm">${esc((n.ver||{}).crit||'—')}</td><td class="ac"><button class="btn s" data-nopen="${n.id}" data-sec="ns6">Verificar</button></td></tr>`}).join('')}</tbody></table></div>`:'<div class="empty"><i class="fa-solid fa-circle-check"></i>No hay no conformidades esperando verificación de eficacia.</div>';
+ const ap=N.filter(n=>['an','pl'].includes(stage(n))).sort((x,y)=>dueAn(x).localeCompare(dueAn(y)));
+ $('#nsAI').textContent=`Plazo: ${P().dAn} días desde la detección`;
+ $('#nsA').innerHTML=ap.length?`<div class="tw"><table><thead><tr><th>NC</th><th>Etapa</th><th>Plazo</th><th>Responsable</th><th></th></tr></thead><tbody>${ap.map(n=>{const d=dueAn(n),l=d<t;return`<tr><td><span class="idb">${esc(n.cod)}</span><div class="sm mu">${esc(trunc(n.desc,60))}</div></td><td>${stPill(stage(n))}</td><td class="num${l?' late':''}">${fD(d)}${l?'<div class="sm">Vencido</div>':''}</td><td class="sm">${esc(n.resp||'—')}</td><td class="ac"><button class="btn s" data-nopen="${n.id}" data-sec="ns4">Abrir</button></td></tr>`}).join('')}</tbody></table></div>`:'<div class="empty"><i class="fa-solid fa-circle-check"></i>Todas las no conformidades abiertas tienen análisis y plan de acción.</div>'}
+$('#nsf').addEventListener('click',e=>{const b=e.target.closest('[data-nsf]');if(b){SF=b.dataset.nsf;segRender()}});
+document.addEventListener('change',e=>{const s=e.target.closest('[data-nsa]');if(!s)return;if(!ready()){segRender();return}const[nid,aid]=s.dataset.nsa.split('|'),n=N.find(x=>x.id==nid);if(!n)return;
+ const rec=JSON.parse(JSON.stringify(n)),a=rec.acc.find(x=>x.id==aid);if(!a)return;const prevS=stage(rec);a.st=s.value;if(a.st=='Implementada'&&!a.fi)a.fi=today();if(a.st!='Implementada')a.fi='';
+ rec.log=[...(rec.log||[]),{at:new Date().toISOString(),ev:`Acción "${trunc(a.a,50)}": ${a.st}`,by:Cl.meId||''}];const ns=stage(rec);if(ns!=prevS)rec.log.push({at:new Date().toISOString(),ev:'Etapa: '+STG[ns][0],by:Cl.meId||''});rec.log=rec.log.slice(-60);rec.st=ns;rec.upd=new Date().toISOString();
+ put(rec);if(CUR&&CUR.id==nid&&!dirty)loadForm({...rec,fotos:CUR.fotos,fotosPend:CUR.fotosPend});ncRefresh();toast(a.st=='Implementada'?'Acción implementada'+(ns=='ve'?': la NC pasa a verificación de eficacia':''):'Estado actualizado')});
+
+/* ---------- Ficha NC ---------- */
+let CUR=null,dirty=false;
+const FS=[['fec','n_fec'],['ori','n_ori'],['tipo','n_tipo'],['proc','n_proc'],['cli','n_cli'],['ins','n_ins'],['ref','n_ref'],['det','n_det'],['resp','n_resp'],['desc','n_desc'],['req','n_req'],['causa','n_causa'],['sim','n_sim'],['sgcd','n_sgcd'],['corr.a','n_ca'],['corr.r','n_cr'],['corr.f','n_cf'],['ver.fp','n_vfp'],['ver.vr','n_vvr'],['ver.crit','n_vcr'],['ver.fv','n_vfv'],['ver.com','n_vco']];
+const gp=(o,p)=>p.split('.').reduce((x,k)=>x==null?undefined:x[k],o);
+const sp=(o,p,v)=>{const k=p.split('.');let x=o;k.slice(0,-1).forEach(s=>{if(!x[s]||typeof x[s]!='object')x[s]={};x=x[s]});x[k[k.length-1]]=v};
+function startNew(){const fresh=()=>{loadForm(blank());go('nced')};if(CUR&&dirty){ask('Ficha en curso','La ficha abierta tiene cambios sin guardar. ¿Descartarlos y comenzar una nueva?',fresh,'Descartar y comenzar',true);return}fresh()}
+function loadForm(c){$('#nexb').hidden=!(c.ex&&!N.some(x=>x.id==c.id));CUR=JSON.parse(JSON.stringify(c));const b=blank();Object.keys(b).forEach(k=>{if(CUR[k]==null)CUR[k]=b[k]});
+ if(!Array.isArray(CUR.why)||CUR.why.length<5)CUR.why=[...(CUR.why||[]),'','','','',''].slice(0,5);
+ opts('#n_ori',ORIG,'Seleccione…',CUR.ori);opts('#n_tipo',TIPOS.map(t=>[t[0],t[1]]),'',CUR.tipo);opts('#n_proc',procs(),'Seleccione…',CUR.proc);
+ FS.forEach(([p,id])=>{const e=$('#'+id);if(e)e.value=gp(CUR,p)??''});$('#n_rie').checked=!!CUR.rie;$('#n_sgc').checked=!!CUR.sgc;$('#n_sgcd').hidden=!CUR.sgc;
+ $$('#nfm .bad').forEach(e=>e.classList.remove('bad'));$('#nerrs').hidden=true;
+ $('#nLogo').src=BR.logo||(typeof GCC!='undefined'?GCC:'');$('#nEmp').textContent=(BR.empresa?BR.empresa+' · ':'')+'Sistema de Gestión de Calidad · ISO 9001:2015, 10.2';$('#nCod').textContent=fmtCod();
+ metRender();whyRender();ishRender();accRender();verRender();simRender();galRender();logRender();srcRender();headUpd();lists();dirty=false;
+ if(CUR.fotosPend){getFotos(CUR.id).then(a=>{if(CUR&&CUR.fotosPend){CUR.fotos=JSON.parse(JSON.stringify(a));delete CUR.fotosPend;galRender()}})}}
+function readForm(){FS.forEach(([p,id])=>{const e=$('#'+id);if(e)sp(CUR,p,e.value.trim())});CUR.rie=$('#n_rie').checked;CUR.sgc=$('#n_sgc').checked;return CUR}
+let dT;function touch(){dirty=true;readForm();headUpd();clearTimeout(dT);dT=setTimeout(()=>{if(!CUR)return;if(!lsSet(LKN.d,{t:new Date().toISOString(),c:CUR}))lsSet(LKN.d,{t:new Date().toISOString(),c:{...CUR,fotos:[]}})},700)}
+$('#nfm').addEventListener('input',e=>{const t=e.target;if(t.closest('#nw5,#nishG,#naccB,#n_gal'))return;t.classList.remove('bad');touch();
+ if(t.id=='n_desc'){const b=$('#nw5 .why0 b');if(b)b.textContent=trunc(t.value||'Describa la no conformidad en la sección 2',220);fishRender()}
+ if(t.id=='n_cli')lists();if(t.id=='n_proc'||t.id=='n_ori'||t.id=='n_cli')simRender();if(t.id=='n_vfp'||t.id=='n_vfv')verRender()});
+$('#nfm').addEventListener('submit',e=>e.preventDefault());
+$('#n_sgc').addEventListener('change',e=>{$('#n_sgcd').hidden=!e.target.checked});
+function srcRender(){const s=CUR.src,el=$('#nsrc');if(!s){el.innerHTML='';return}const v=V.find(x=>x.id==s.vid),it=v&&(v.items||[]).find(i=>i.id==s.it);
+ el.innerHTML=`<div class="srcb"><i class="fa-solid fa-clipboard-check"></i><span>Originada en el acta <b>${esc(s.folio)}</b>${v?` del ${fD(v.fec)} · ${esc(v.ins)}`:''}${it?` · punto «${esc(trunc(it.t,70))}»${it.k?' (crítico)':''}`:''}.</span>${v?`<button type="button" class="btn s" data-op="${esc(v.id)}"><i class="fa-solid fa-eye"></i>Ver acta</button>`:'<span class="sm">El acta ya no existe en el historial.</span>'}</div>`}
+function headUpd(){if(!CUR)return;const s=stage(CUR),nd=nextDue(CUR);
+ $('#nFolio').textContent=CUR.cod||'Sin guardar';$('#nEt').textContent=STG[s][0];$('#nUpd').textContent=fDT(CUR.upd);
+ const idx=STEPS.findIndex(x=>x[0]==s);
+ $('#nstp').innerHTML=s=='nu'?`<div class="anul"><i class="fa-solid fa-ban"></i>Anulada el ${fD((CUR.anul||{}).at)}: ${esc((CUR.anul||{}).m||'')}</div>`:`<ol class="steps">${STEPS.map(([k,l],i)=>{const done=i<idx||s=='ce';return`<li class="${done?'done':i==idx?'cur':''}"><span>${done?'✓':i+1}</span>${l}</li>`}).join('')}</ol>`;
+ $('#nbSt').innerHTML=stPill(s);$('#nbDue').className='dueb '+(nd?(nd.late?'l':nd.soon?'s':''):'');$('#nbDue').textContent=nd?`${nd.late?'Vencido':'Próximo'}: ${trunc(nd.w,40)} · ${fD(nd.d)}`:s=='ce'?'Cerrada y eficaz':'';
+ const saved=N.some(x=>x.id==CUR.id),own=Cl.admin||!Cl.meId||CUR.by==Cl.meId;
+ $('#nbAnul').hidden=!saved||!own||s=='nu'||s=='ce';$('#nbDel').hidden=!saved||!Cl.admin;$('#nbHold').hidden=!saved||!Cl.admin;$('#nbHold').innerHTML=`<i class="fa-solid fa-${CUR.hold?'lock-open':'lock'}"></i>${CUR.hold?'Quitar bloqueo':'Bloquear tratamiento'}`;$('#nholdB').hidden=!CUR.hold;
+ const cn=$('#ncicN');cn.hidden=!CUR.cic;if(CUR.cic)cn.querySelector('span').innerHTML=`<b>Ciclo ${CUR.cic+1}.</b> La verificación anterior resultó no eficaz: revise la causa raíz y defina nuevas acciones.`}
+
+/* Método de análisis */
+function metRender(){$$('#nmet [data-met]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.met==CUR.met));$('#nw5').hidden=CUR.met=='ISH';$('#nwI').hidden=CUR.met=='5P'}
+$('#nmet').addEventListener('click',e=>{const b=e.target.closest('[data-met]');if(!b)return;CUR.met=b.dataset.met;metRender();touch()});
+function whyRender(){$('#nw5').innerHTML=`<div class="why0"><span>Problema</span><b>${esc(trunc(CUR.desc||'Describa la no conformidad en la sección 2',220))}</b></div>`+CUR.why.map((x,i)=>`<label class="why"><span class="wn">${i+1}</span><span class="wl">¿Por qué ${i?'ocurrió lo anterior':'ocurrió el problema'}?</span><input class="inp" data-why="${i}" value="${esc(x)}" placeholder="${i==0?'Ej: Los dispensadores no se repusieron durante el turno':'Porque…'}"></label>`).join('')+`<button type="button" class="lk" id="nwhyUse" style="font-size:12px;margin-top:4px"><i class="fa-solid fa-arrow-down"></i> Usar la última respuesta como causa raíz</button>`}
+$('#nw5').addEventListener('input',e=>{const t=e.target;if(t.dataset.why==null)return;CUR.why[+t.dataset.why]=t.value;touch()});
+$('#nw5').addEventListener('click',e=>{if(!e.target.closest('#nwhyUse'))return;const l=[...CUR.why].reverse().find(x=>String(x).trim());if(!l){toast('Responda al menos un porqué');return}$('#n_causa').value=l.trim();$('#n_causa').classList.remove('bad');touch();toast('Causa raíz completada: revísela y ajústela si es necesario')});
+function ishRender(){$('#nishG').innerHTML=M6.map(([k,n,ic])=>{const cs=CUR.ish[k]||[];return`<div class="ishc" data-k="${k}"><div class="ishh"><i class="fa-solid ${ic}"></i>${n}<span class="c">${cs.length}</span></div>${cs.map((c,j)=>`<div class="ishi${c.r?' rt':''}" data-j="${j}"><input class="inp" data-ist value="${esc(c.t)}" aria-label="Causa ${j+1} de ${n}"><button type="button" class="star" data-root aria-pressed="${!!c.r}" title="${c.r?'Quitar marca de causa raíz':'Marcar como causa raíz'}" aria-label="${c.r?'Quitar marca de causa raíz':'Marcar como causa raíz'}"><i class="fa-solid fa-star"></i></button><button type="button" class="xdel" data-idel title="Quitar" aria-label="Quitar causa"><i class="fa-solid fa-xmark"></i></button></div>`).join('')}<div class="ishadd"><input class="inp" data-iadd placeholder="Agregar causa" aria-label="Agregar causa a ${n}"><button type="button" class="btn s" data-iaddb aria-label="Agregar"><i class="fa-solid fa-plus"></i></button></div></div>`}).join('');fishRender()}
+function ishAdd(card){const k=card.dataset.k,i=card.querySelector('[data-iadd]'),t=i.value.trim();if(!t){i.focus();return}(CUR.ish[k]=CUR.ish[k]||[]).push({t,r:false});ishRender();touch();const ni=$(`#nishG .ishc[data-k="${k}"] [data-iadd]`);if(ni)ni.focus()}
+$('#nishG').addEventListener('click',e=>{const card=e.target.closest('.ishc');if(!card)return;const k=card.dataset.k,row=e.target.closest('.ishi');
+ if(e.target.closest('[data-iaddb]')){ishAdd(card);return}
+ if(!row)return;const c=CUR.ish[k][+row.dataset.j];
+ if(e.target.closest('[data-root]')){c.r=!c.r;ishRender();touch()}else if(e.target.closest('[data-idel]')){CUR.ish[k].splice(+row.dataset.j,1);ishRender();touch()}});
+$('#nishG').addEventListener('keydown',e=>{if(e.key=='Enter'&&e.target.matches('[data-iadd]')){e.preventDefault();ishAdd(e.target.closest('.ishc'))}});
+$('#nishG').addEventListener('input',e=>{if(!e.target.matches('[data-ist]'))return;const k=e.target.closest('.ishc').dataset.k,j=+e.target.closest('.ishi').dataset.j;CUR.ish[k][j].t=e.target.value;fishRender();touch()});
+$('#nishUse').onclick=()=>{const r=M6.flatMap(([k,n])=>(CUR.ish[k]||[]).filter(c=>c.r&&c.t.trim()).map(c=>c.t.trim()));if(!r.length){toast('Marque con la estrella las causas raíz del diagrama');return}$('#n_causa').value=r.join('. ')+'.';$('#n_causa').classList.remove('bad');touch();toast('Causa raíz completada: revise la redacción')};
+
+/* Diagrama de Ishikawa: geometría compartida por la pantalla y el PDF */
+function fishGeo(n){const W=900,H=380,cy=190,hx=716,L=[],T=[],xs=[250,470,690];
+ L.push([24,cy,hx,cy,3.2,'nav']);
+ M6.forEach(([k,lab],i)=>{const top=i<3,x=xs[i%3]-12,y0=top?42:H-42,x0=x-112;L.push([x0,y0,x,cy,1.8,'mu']);
+  T.push({x:x0,y:top?y0-12:y0+20,t:lab.toUpperCase(),s:10.5,b:1,c:'nav',a:'middle'});
+  const cs=(n.ish&&n.ish[k]||[]).filter(c=>String(c.t||'').trim()).slice(0,5);
+  cs.forEach((c,j)=>{const f=.12+(j+.5)/cs.length*.78,px=x0+(x-x0)*f,py=y0+(cy-y0)*f;L.push([px-104,py,px,py,c.r?1.6:.9,c.r?'cr':'bd']);T.push({x:px-104,y:py-3.5,t:trunc(c.t,25),s:9,b:c.r?1:0,c:c.r?'cr':'tx',a:'start'})})});
+ return{W,H,L,T,box:{x:hx,y:cy-56,w:176,h:112,lines:wrap(n.desc||'Problema',27).slice(0,6)}}}
+const FC={nav:'#0B2E3D',mu:'#557079',cr:'#D93A2E',bd:'#CBDADD',tx:'#0B2E3D',or:'#F2A93B'};
+function fishSVG(n){const g=fishGeo(n),b=g.box;let s=`<svg viewBox="0 0 ${g.W} ${g.H}" role="img" aria-label="Diagrama de Ishikawa" font-family="'Source Sans 3',system-ui,sans-serif">`;
+ g.L.forEach(([a,b2,c,d,w,col])=>s+=`<line x1="${a}" y1="${b2}" x2="${c}" y2="${d}" stroke="${FC[col]}" stroke-width="${w}" stroke-linecap="round"/>`);
+ g.T.forEach(t=>s+=`<text x="${t.x}" y="${t.y}" font-size="${t.s}" font-weight="${t.b?700:500}" fill="${FC[t.c]}" text-anchor="${t.a}">${esc(t.t)}</text>`);
+ s+=`<rect x="${b.x}" y="${b.y}" width="${b.w}" height="${b.h}" rx="8" fill="${FC.nav}"/><rect x="${b.x}" y="${b.y+b.h-4}" width="${b.w}" height="4" fill="${FC.or}"/>`;
+ const lh=14,y0=b.y+b.h/2-(b.lines.length-1)*lh/2+4;b.lines.forEach((l,i)=>s+=`<text x="${b.x+b.w/2}" y="${y0+i*lh}" font-size="10.5" font-weight="600" fill="#fff" text-anchor="middle">${esc(l)}</text>`);
+ return s+'</svg>'}
+function fishRender(){if(CUR)$('#nfish').innerHTML=fishSVG({...CUR,desc:$('#n_desc').value||CUR.desc})}
+
+/* NC similares */
+function simRender(){const p=$('#n_proc').value,o=$('#n_ori').value,c=($('#n_cli').value||'').trim().toLowerCase(),ins=($('#n_ins').value||'').trim().toLowerCase(),lim=addD(today(),-365);
+ const s=N.filter(n=>n.id!=CUR.id&&!n.anul&&(n.fec||'')>=lim&&((p&&n.proc==p&&(!c||(n.cli||'').toLowerCase()==c))||(c&&o&&(n.cli||'').toLowerCase()==c&&n.ori==o)||(ins&&(n.ins||'').toLowerCase()==ins))).slice(0,6);
+ $('#nsimL').innerHTML=s.length?`<span class="sm mu">${s.length} NC del último año del mismo cliente, centro o proceso:</span>`+s.map(n=>`<div><button type="button" class="ncl" data-nopen="${n.id}">${esc(n.cod)}</button>${stPill(stage(n))}<span>${esc(trunc(n.desc,90))}</span></div>`).join(''):'<span class="sm mu">No hay no conformidades similares registradas en el último año.</span>'}
+
+/* Plan de acción */
+function accRender(){const cur=cyc(CUR),ca=curAcc(CUR);
+ $('#naccB').innerHTML=CUR.acc.length?CUR.acc.map((a,n)=>{if((a.c||0)<cur)return`<tr class="old"><td><span class="tg">${esc(a.t)}</span></td><td>${esc(a.a)}<div class="sm">Ciclo ${(a.c||0)+1} · no eficaz</div></td><td>${esc(a.r)}</td><td class="num">${fD(a.f)}</td><td>${esc(a.st)}</td><td class="num">${fD(a.fi)}</td><td>${esc(a.ev||'')}</td><td></td></tr>`;
+  const late=aLate(a);return`<tr data-n="${n}"${late?' class="lt"':''}><td><select class="inp" data-k="t" aria-label="Tipo">${ATIPO.map(x=>`<option${x==a.t?' selected':''}>${x}</option>`).join('')}</select></td><td><input class="inp" data-k="a" value="${esc(a.a)}" placeholder="Qué se hará para eliminar la causa" aria-label="Acción"></td><td><input class="inp" data-k="r" list="n_dl_per" value="${esc(a.r)}" placeholder="Nombre o cargo" aria-label="Responsable"></td><td><input class="inp" type="date" data-k="f" value="${esc(a.f)}" aria-label="Fecha compromiso">${late?'<div class="sm late">Vencida</div>':''}</td><td><select class="inp" data-k="st" aria-label="Estado">${AST.map(x=>`<option${x==a.st?' selected':''}>${x}</option>`).join('')}</select></td><td><input class="inp" type="date" data-k="fi" value="${esc(a.fi||'')}" aria-label="Fecha implementación"></td><td><input class="inp" data-k="ev" value="${esc(a.ev||'')}" placeholder="Registro, foto, documento" aria-label="Evidencia"></td><td><button type="button" class="xdel" data-adel title="Quitar acción" aria-label="Quitar acción"><i class="fa-solid fa-trash-can"></i></button></td></tr>`}).join(''):`<tr><td colspan="8"><div class="empty" style="padding:12px">Sin acciones. Defina al menos una acción correctiva que elimine la causa raíz.</div></td></tr>`;
+ const dn=ca.filter(a=>a.st=='Implementada').length;$('#naccTag').textContent=ca.length?`${dn}/${ca.length} implementadas`:'0'}
+$('#naccB').addEventListener('input',e=>{const tr=e.target.closest('tr[data-n]');if(!tr)return;const a=CUR.acc[+tr.dataset.n],k=e.target.dataset.k;a[k]=e.target.value;e.target.classList.remove('bad');
+ if(k=='st'){if(a.st=='Implementada'&&!a.fi)a.fi=today();if(a.st!='Implementada')a.fi='';accRender();verRender()}
+ if(k=='fi'&&a.fi&&a.st!='Implementada'){a.st='Implementada';accRender();verRender()}
+ if(k=='f')accRender();touch()});
+$('#naccB').addEventListener('click',e=>{if(e.target.closest('[data-adel]')){CUR.acc.splice(+e.target.closest('tr').dataset.n,1);accRender();verRender();touch()}});
+$('#naccAdd').onclick=()=>{CUR.acc.push({id:uid(),t:'Correctiva',a:'',r:$('#n_resp').value.trim(),f:addD(today(),15),st:'Pendiente',fi:'',ev:'',c:cyc(CUR)});accRender();touch();const l=$$('#naccB tr[data-n]');const i=l[l.length-1].querySelector('[data-k=a]');if(i)i.focus()};
+
+/* Verificación de eficacia */
+function verRender(){const v=CUR.ver||{},ca=curAcc(CUR),all=ca.length&&ca.every(a=>a.st=='Implementada');
+ $$('#nvres [data-vr]').forEach(b=>{b.setAttribute('aria-pressed',v.res==b.dataset.vr);b.disabled=!all});
+ $('#nvresI').textContent=!ca.length?'Disponible cuando el plan de acción esté implementado':!all?`Faltan ${ca.filter(a=>a.st!='Implementada').length} acción(es) por implementar`:v.res=='Eficaz'?'La NC queda cerrada al guardar':'Registre el resultado cuando se cumpla el criterio';
+ const sug=verDue({...CUR,ver:{}});$('#nh_vfp').textContent=!v.fp&&sug?'Sugerida: '+fD(sug)+` (${P().dVer} días tras la última acción)`:'';
+ $('#nvhist').innerHTML=(CUR.vh||[]).map((h,i)=>`<div class="vh"><b class="late">Verificación no eficaz · ciclo ${(h.cic||i)+1}</b> · ${fD(h.fv)}${h.vr?' · '+esc(h.vr):''}<div>${esc(h.com||'')}</div>${h.crit?`<div class="mu">Criterio: ${esc(h.crit)}</div>`:''}</div>`).join('')}
+$('#nvres').addEventListener('click',e=>{const b=e.target.closest('[data-vr]');if(!b||b.disabled)return;readForm();const r=b.dataset.vr;
+ if(r=='Eficaz'){CUR.ver.res=CUR.ver.res=='Eficaz'?'':'Eficaz';if(CUR.ver.res&&!CUR.ver.fv){CUR.ver.fv=today();$('#n_vfv').value=CUR.ver.fv}verRender();touch();if(CUR.ver.res)toast('Marcada como eficaz: guarde para cerrar la no conformidad');return}
+ if(!String(CUR.ver.com||'').trim()){$('#n_vco').classList.add('bad');$('#n_vco').focus();toast('Describa en "Resultado observado" por qué no fue eficaz');return}
+ ask('Acciones no eficaces','Se archivará esta verificación y la no conformidad se reabre en un nuevo ciclo: revise la causa raíz y defina nuevas acciones.',()=>{CUR.vh=[...(CUR.vh||[]),{...CUR.ver,res:'No eficaz',fv:CUR.ver.fv||today(),cic:cyc(CUR)}];CUR.cic=cyc(CUR)+1;CUR.ver={};CUR.log=[...(CUR.log||[]),{at:new Date().toISOString(),ev:`Verificación no eficaz: se abre el ciclo ${CUR.cic+1}`,by:Cl.meId||''}];
+  ['n_vfp','n_vvr','n_vcr','n_vfv','n_vco'].forEach(id=>$('#'+id).value='');accRender();verRender();logRender();touch();$('#ns4').scrollIntoView({behavior:'smooth'});toast('Nuevo ciclo abierto. Guarde los cambios.')},'Reabrir con nuevo ciclo',true)});
+
+/* Fotos de la ficha */
+const MAXN=4;
+async function addFiles(files){const imgs=[...files].filter(f=>f.type.startsWith('image/'));if(!imgs.length)return;const room=MAXN-CUR.fotos.length;if(room<=0){toast(`Máximo ${MAXN} fotografías por ficha`);return}
+ if(imgs.length>room)toast(`Solo se agregaron ${room} de ${imgs.length}: el máximo es ${MAXN}`);
+ for(const f of imgs.slice(0,room)){try{CUR.fotos.push({data:await compress(f),cap:''});galRender()}catch(e){toast('No se pudo leer la imagen '+f.name)}}touch()}
+$('#n_ph').onchange=e=>{addFiles(e.target.files);e.target.value=''};
+{const dz=$('#n_drop');['dragenter','dragover'].forEach(t=>dz.addEventListener(t,e=>{e.preventDefault();dz.classList.add('ov')}));['dragleave','drop'].forEach(t=>dz.addEventListener(t,e=>{e.preventDefault();dz.classList.remove('ov')}));dz.addEventListener('drop',e=>addFiles(e.dataTransfer.files))}
+function galRender(){$('#n_drop').hidden=CUR.fotos.length>=MAXN;
+ $('#n_gal').innerHTML=CUR.fotosPend?'<div class="empty">Cargando fotos…</div>':CUR.fotos.map((f,n)=>`<div class="ph" data-n="${n}"><img src="${f.data}" alt="Evidencia ${n+1}"><button type="button" class="xp" data-xp title="Quitar foto" aria-label="Quitar foto"><i class="fa-solid fa-xmark"></i></button><input class="inp" data-cap value="${esc(f.cap)}" placeholder="Descripción de la foto ${n+1}" aria-label="Descripción de la foto ${n+1}"></div>`).join('')}
+$('#n_gal').addEventListener('click',e=>{if(e.target.closest('[data-xp]')){CUR.fotos.splice(+e.target.closest('.ph').dataset.n,1);galRender();touch()}});
+$('#n_gal').addEventListener('input',e=>{if(e.target.matches('[data-cap]')){CUR.fotos[+e.target.closest('.ph').dataset.n].cap=e.target.value;touch()}});
+function logRender(){$('#nlogL').innerHTML=(CUR.log||[]).length?[...CUR.log].reverse().map(l=>`<span>${fDT(l.at)} · ${esc(l.ev)}${l.by?' · '+esc(nameOf(l.by)):''}</span>`).join(''):'<span>Sin movimientos. El historial se completa al guardar.</span>';resolveNames((CUR.log||[]).map(l=>l.by)).then(()=>{})}
+
+/* Validación y guardado */
+function validate(){const E=[],bad=(el,msg)=>{const e=typeof el=='string'?$(el):el;if(e)e.classList.add('bad');E.push({msg,el:e})};$$('#nfm .bad').forEach(e=>e.classList.remove('bad'));
+ [['#n_fec','Indique la fecha de detección'],['#n_ori','Seleccione el origen'],['#n_tipo','Seleccione la clasificación'],['#n_proc','Seleccione el proceso afectado'],['#n_resp','Indique el responsable de la NC'],['#n_desc','Describa la no conformidad']].forEach(([s,m])=>{if(!$(s).value.trim())bad(s,m)});
+ if($('#n_fec').value>today())bad('#n_fec','La fecha de detección no puede ser futura');
+ if($('#n_cf').value&&$('#n_cf').value<$('#n_fec').value)bad('#n_cf','La corrección no puede ser anterior a la detección');
+ const ca=curAcc(CUR);if(ca.some(a=>a.t=='Correctiva')&&!$('#n_causa').value.trim())bad('#n_causa','Defina la causa raíz antes de registrar acciones correctivas');
+ CUR.acc.forEach((a,n)=>{if((a.c||0)<cyc(CUR))return;const tr=$(`#naccB tr[data-n="${n}"]`);if(!tr)return;const i=ca.indexOf(a)+1;
+  if(!String(a.a||'').trim())bad(tr.querySelector('[data-k=a]'),`Acción ${i}: describa la acción`);if(!String(a.r||'').trim())bad(tr.querySelector('[data-k=r]'),`Acción ${i}: indique el responsable`);
+  if(!a.f)bad(tr.querySelector('[data-k=f]'),`Acción ${i}: indique la fecha de compromiso`);if(a.st=='Implementada'&&!a.fi)bad(tr.querySelector('[data-k=fi]'),`Acción ${i}: indique la fecha de implementación`);
+  if(a.fi&&a.fi>today())bad(tr.querySelector('[data-k=fi]'),`Acción ${i}: la fecha de implementación no puede ser futura`)});
+ const v=CUR.ver||{};if(v.res=='Eficaz'){if(!$('#n_vfv').value)bad('#n_vfv','Indique la fecha de verificación');if(!$('#n_vvr').value.trim())bad('#n_vvr','Indique quién verificó la eficacia');if(!$('#n_vco').value.trim())bad('#n_vco','Describa el resultado observado');if(!ca.length||ca.some(a=>a.st!='Implementada'))E.push({msg:'Para cerrar como eficaz, todas las acciones deben estar implementadas',el:$('#ns5')})}
+ if($('#n_vfv').value&&$('#n_vfv').value>today())bad('#n_vfv','La fecha de verificación no puede ser futura');
+ return E}
+function showErr(E){const b=$('#nerrs');if(!E.length){b.hidden=true;return}b.hidden=false;b.innerHTML=`<b><i class="fa-solid fa-circle-exclamation"></i> Revise ${E.length} punto${E.length>1?'s':''} antes de guardar:</b><ul>${E.map((e,n)=>`<li data-e="${n}">${esc(e.msg)}</li>`).join('')}</ul>`;
+ b.onclick=ev=>{const li=ev.target.closest('[data-e]');if(li){const el=E[+li.dataset.e].el;if(el){el.scrollIntoView({behavior:'smooth',block:'center'});if(el.focus)setTimeout(()=>el.focus({preventScroll:true}),300)}}};b.scrollIntoView({behavior:'smooth',block:'nearest'})}
+function commit(){if(!ready())return null;readForm();const prev=N.find(x=>x.id==CUR.id),prevN=prev?prev.nf||0:0,ps=prev?stage(prev):null;const now=new Date().toISOString(),by=Cl.meId||'';
+ const rec=JSON.parse(JSON.stringify(CUR));delete rec.fotos;delete rec.fotosPend;
+ if(!rec.cod)rec.cod=nextCode(rec.fec);if(N.some(x=>x.cod==rec.cod&&x.id!=rec.id))rec.cod=nextCode(rec.fec);
+ const s=stage(rec);rec.st=s;rec.cierre=s=='ce'?(rec.ver.fv||today()):'';rec.nf=CUR.fotosPend?(prev?prev.nf||0:0):CUR.fotos.length;rec.upd=now;rec.by=rec.by||by||'local';
+ rec.log=[...(rec.log||[])];if(!prev)rec.log.push({at:now,ev:'No conformidad registrada',by});else rec.log.push({at:now,ev:'Cambios guardados',by});if(s!=ps&&(prev||s!='an'))rec.log.push({at:now,ev:'Etapa: '+STG[s][0],by});rec.log=rec.log.slice(-60);
+ put(rec);if(!CUR.fotosPend)putFotos(rec.id,JSON.parse(JSON.stringify(CUR.fotos)),prevN);lsDel(LKN.d);dirty=false;return rec}
+$('#nbSave').onclick=()=>{readForm();const E=validate();showErr(E);if(E.length)return;const ex=CUR.ex,r=commit();if(!r)return;
+ CUR.cod=r.cod;CUR.upd=r.upd;CUR.by=r.by;CUR.log=r.log;headUpd();logRender();ncRefresh();
+ toast(r.st=='ce'?`${r.cod} cerrada: acciones eficaces`:`${r.cod} guardada · ${STG[r.st][0]}`+(ex?' (ejemplo: puede eliminarla desde la ficha)':''))};
+$('#nbPdf').onclick=()=>{const n=N.find(x=>x.id==CUR.id);if(!n){toast('Guarde la ficha para generar el PDF');return}if(dirty){toast('Guarde los cambios antes de generar el PDF');return}pdfNC(n,$('#nbPdf'))};
+$('#nbAnul').onclick=()=>ask('Anular no conformidad','La ficha se conserva en el registro como anulada, para mantener la trazabilidad. Indique el motivo.',m=>{const n=N.find(x=>x.id==CUR.id);if(!n||!ready())return;const rec=JSON.parse(JSON.stringify(n));rec.anul={at:today(),m,by:Cl.meId||''};rec.st='nu';rec.log=[...(rec.log||[]),{at:new Date().toISOString(),ev:'Anulada: '+m,by:Cl.meId||''}].slice(-60);rec.upd=new Date().toISOString();put(rec);loadForm({...rec,fotos:CUR.fotos});ncRefresh();toast(rec.cod+' anulada')},'Anular',true,'Ej: registro duplicado de NC-2026-004');
+$('#nbDel').onclick=()=>{const n=N.find(x=>x.id==CUR.id);if(!n)return;ask('Eliminar no conformidad',`Se eliminará definitivamente la ficha ${n.cod} con su análisis, acciones y fotos. Si fue un registro válido, es preferible anularla para conservar la trazabilidad.${n.src?' Si se elimina, el punto del acta '+n.src.folio+' queda sin NC y podrá volver a crearse desde el registro.':''}`,()=>{if(!ready())return;delN(n.id);putFotos(n.id,[],n.nf||4);delete FOT[n.id];CUR=null;dirty=false;go('comp');cpGo('reg');ncRefresh();toast('Ficha '+n.cod+' eliminada')},'Eliminar',true)};
+$('#nbHold').onclick=()=>{const n=N.find(x=>x.id==CUR.id);if(!n||!ready()||!Cl.admin)return;const rec=JSON.parse(JSON.stringify(n)),on=!rec.hold;if(on)rec.hold={at:today(),by:Cl.meId||'',m:'Bloqueo de tratamiento solicitado por el titular'};else delete rec.hold;
+ rec.log=[...(rec.log||[]),{at:new Date().toISOString(),ev:on?'Tratamiento bloqueado':'Bloqueo de tratamiento retirado',by:Cl.meId||''}].slice(-60);put(rec);CUR.hold=rec.hold;CUR.log=rec.log;headUpd();logRender();ncRefresh();toast(on?'Tratamiento bloqueado':'Bloqueo retirado')};
+$('#nBack').onclick=()=>{const back=()=>{CUR=null;dirty=false;go('comp');cpGo('reg')};if(CUR&&dirty)ask('Cambios sin guardar','La ficha tiene cambios sin guardar. ¿Descartarlos y volver al registro?',back,'Descartar y volver',true);else back()};
+$('#nNew').onclick=startNew;
+
+/* ---------- Indicadores ---------- */
+const MN=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+function dashRender(){const d=$('#ndD').value,h=$('#ndH').value,p=$('#ndP').value,c=$('#ndC').value;
+ const a=N.filter(n=>!n.anul&&(!d||(n.fec||'').slice(0,7)>=d)&&(!h||(n.fec||'').slice(0,7)<=h)&&(!p||n.proc==p)&&(!c||n.cli==c));
+ const none='<div class="empty"><i class="fa-solid fa-chart-simple"></i>Sin no conformidades en el período.</div>';
+ const op=a.filter(isOpen),ce=a.filter(n=>stage(n)=='ce'),vr=a.reduce((s,n)=>s+(n.vh||[]).length,0),ins=a.filter(n=>n.ori=='Inspección de servicio').length;
+ const dur=ce.map(n=>daysTo(n.cierre||(n.ver||{}).fv)-daysTo(n.fec)).filter(x=>x>=0),avgD=dur.length?Math.round(dur.reduce((x,y)=>x+y,0)/dur.length):null;
+ const acc=a.flatMap(curAcc),imp=acc.filter(x=>x.st=='Implementada'),ot=imp.filter(x=>x.fi&&x.f&&x.fi<=x.f).length,lt=acc.filter(aLate).length;
+ $('#ndK').innerHTML=kc('fa-file-circle-exclamation','NC registradas',a.length,'ink',`${a.filter(n=>n.tipo=='Mayor').length} mayores · ${ins} desde inspecciones`)+kc('fa-folder-open','Abiertas',op.length,'imp','',op.length?'warn':'')+kc('fa-circle-check','Cerradas eficaces',ce.length,'tol')+kc('fa-bullseye','Eficacia de las acciones',ce.length+vr?Math.round(100*ce.length/(ce.length+vr))+'%':'—','info',vr?vr+' verificación'+(vr>1?'es':'')+' no eficaz'+(vr>1?'es':''):'')+kc('fa-stopwatch','Días promedio al cierre',avgD??'—','info')+kc('fa-calendar-check','Acciones a tiempo',imp.length?Math.round(100*ot/imp.length)+'%':'—','mod',lt?lt+' vencidas':'',lt?'alert':'');
+ if(!a.length){['#ndMon','#ndEt','#ndOri','#ndPro','#ndTip','#nd6M','#ndRes'].forEach(s=>$(s).innerHTML=none);return}
+ const months=[];{const end=h||today().slice(0,7);let [y,m]=end.split('-').map(Number);for(let i=0;i<6;i++){months.unshift(y+'-'+String(m).padStart(2,'0'));m--;if(!m){m=12;y--}}}
+ const reg=months.map(m=>a.filter(n=>(n.fec||'').startsWith(m)).length),cl=months.map(m=>a.filter(n=>stage(n)=='ce'&&(n.cierre||'').startsWith(m)).length),mx=Math.max(1,...reg,...cl);
+ $('#ndMon').innerHTML=`<div class="vb2">${months.map((m,i)=>`<div><span class="bc"><b>${reg[i]}</b><i style="height:${100*reg[i]/mx}%;background:var(--teal)"></i></span><span class="bc"><b>${cl[i]}</b><i style="height:${100*cl[i]/mx}%;background:var(--tol-solid)"></i></span></div>`).join('')}</div><div class="vl">${months.map(m=>`<span>${MN[+m.slice(5)-1]} ${m.slice(2,4)}</span>`).join('')}</div><div class="ll"><span><i style="background:var(--teal)"></i>Registradas</span><span><i style="background:var(--tol-solid)"></i>Cerradas</span></div>`;
+ const ek=['an','pl','im','ve','ce'],ec=ek.map(k=>[k,a.filter(n=>stage(n)==k).length]);
+ $('#ndEt').innerHTML=`<div class="stk">${ec.filter(x=>x[1]).map(([k,n])=>`<i style="width:${100*n/a.length}%;background:var(--st-${k})" title="${STG[k][0]}: ${n}"></i>`).join('')}</div><div class="lg2">${ec.map(([k,n])=>`<span><i style="background:var(--st-${k})"></i>${STG[k][0]} <b class="num">${n}</b></span>`).join('')}</div>`;
+ const grp=f=>{const m={};a.forEach(n=>{const k=f(n)||'Sin dato';m[k]=(m[k]||0)+1});return Object.entries(m).sort((x,y)=>y[1]-x[1])};
+ const go2=(sel,arr,col)=>{const m=Math.max(1,...arr.map(x=>x[1]));$(sel).innerHTML=arr.slice(0,10).map(([k,v])=>hbar(k,v,m,col,v+' · '+Math.round(100*v/a.length)+'%')).join('')};
+ go2('#ndOri',grp(n=>n.ori),'var(--teal)');go2('#ndPro',grp(n=>n.proc),'var(--teal)');
+ const tc=TIPOS.map(t=>[t,a.filter(n=>n.tipo==t[0]).length]),tm=Math.max(1,...tc.map(x=>x[1]));$('#ndTip').innerHTML=tc.map(([t,v])=>hbar(t[1],v,tm,tipoC(t[0]),String(v))).join('');
+ const m6=M6.map(([k,l])=>{let r=0,all=0;a.forEach(n=>{const cs=(n.ish&&n.ish[k]||[]).filter(x=>x.t);all+=cs.length;r+=cs.filter(x=>x.r).length});return[l,r,all]}),m6m=Math.max(1,...m6.map(x=>x[1]));
+ $('#nd6M').innerHTML=m6.some(x=>x[2])?m6.sort((x,y)=>y[1]-x[1]||y[2]-x[2]).map(([l,r,t])=>hbar(l,r,m6m,'var(--int-solid)',`${r} raíz · ${t} causa${t==1?'':'s'}`)).join('')+'<div class="sm mu">Causas marcadas con estrella en los diagramas de Ishikawa del período.</div>':'<div class="empty">Aún no hay análisis con Ishikawa en el período.</div>';
+ const rs={};a.forEach(n=>curAcc(n).forEach(x=>{const k=x.r||'Sin responsable';const o=rs[k]=rs[k]||{t:0,p:0,l:0,i:0,ot:0};o.t++;if(x.st=='Implementada'){o.i++;if(x.fi&&x.f&&x.fi<=x.f)o.ot++}else{o.p++;if(aLate(x))o.l++}}));
+ const rl=Object.entries(rs).sort((x,y)=>y[1].l-x[1].l||y[1].p-x[1].p);
+ $('#ndRes').innerHTML=rl.length?`<div class="tw"><table><thead><tr><th>Responsable</th><th>Acciones</th><th>Pendientes</th><th>Vencidas</th><th>Implementadas</th><th>A tiempo</th></tr></thead><tbody>${rl.map(([k,o])=>`<tr><td><b>${esc(k)}</b></td><td class="num">${o.t}</td><td class="num">${o.p}</td><td class="num">${o.l?`<span class="late">${o.l}</span>`:0}</td><td class="num">${o.i}</td><td class="num">${o.i?Math.round(100*o.ot/o.i)+'%':'—'}</td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">Sin acciones registradas en el período.</div>'}
+['#ndD','#ndH','#ndP','#ndC'].forEach(s=>$(s).addEventListener('input',dashRender));
+
+/* ---------- Excel ---------- */
+const xlsxLib=async()=>{if(!window.XLSX)await loadJs('https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js');return window.XLSX};
+$('#nxXls').onclick=async()=>{const a=N.filter(n=>!n.hold);if(!a.length){toast('No hay fichas para exportar');return}let X;try{X=await xlsxLib()}catch(e){toast('No se pudo cargar el generador de Excel');return}
+ const fm=BR.ncCod?fmtCod():'';
+ const s1=a.map(n=>{const nd=nextDue(n);return{Formato:fm,'Código':n.cod,'Fecha detección':n.fec,Origen:n.ori,'Acta de origen':n.src?n.src.folio:'','Clasificación':tipoN(n.tipo),Proceso:n.proc,Cliente:n.cli,Centro:n.ins,Referencia:n.ref,'Detectado por':n.det,Responsable:n.resp,'Descripción':n.desc,'Requisito incumplido':n.req,'Corrección inmediata':(n.corr||{}).a,'Método de análisis':n.met=='ISH'?'Ishikawa':n.met=='AMB'?'5 porqués e Ishikawa':'5 porqués','Causa raíz':n.causa,'NC similares / alcance':n.sim,Etapa:STG[stage(n)][0],Ciclos:(n.cic||0)+1,'Acciones (ciclo vigente)':curAcc(n).length,'Acciones implementadas':curAcc(n).filter(x=>x.st=='Implementada').length,'Próximo vencimiento':nd?nd.d:'','Tarea pendiente':nd?nd.w:'',Vencida:nd&&nd.late?'Sí':'No','Fecha de cierre':n.cierre||'','Riesgos actualizados':n.rie?'Sí':'No','Cambios en el SGC':n.sgc?(n.sgcd||'Sí'):'No',Anulada:n.anul?n.anul.m:''}});
+ const s2=a.flatMap(n=>(n.acc||[]).map(x=>({'Código NC':n.cod,Ciclo:(x.c||0)+1,Tipo:x.t,'Acción':x.a,Responsable:x.r,'Fecha compromiso':x.f,Estado:x.st,'Fecha implementación':x.fi||'','A tiempo':x.st=='Implementada'?(x.fi&&x.f&&x.fi<=x.f?'Sí':'No'):'',Vencida:aLate(x)&&(x.c||0)==cyc(n)?'Sí':'No',Evidencia:x.ev||''})));
+ const s3=a.flatMap(n=>[...(n.vh||[]).map(v=>({...v,_c:(v.cic||0)+1})),...(n.ver&&(n.ver.fp||n.ver.res)?[{...n.ver,_c:cyc(n)+1}]:[])].map(v=>({'Código NC':n.cod,Ciclo:v._c,'Fecha programada':v.fp||'',Verificador:v.vr||'',Criterio:v.crit||'','Fecha verificación':v.fv||'',Resultado:v.res||'Pendiente','Resultado observado':v.com||''})));
+ const s4=a.flatMap(n=>M6.flatMap(([k,l])=>(n.ish&&n.ish[k]||[]).filter(c=>c.t).map(c=>({'Código NC':n.cod,Proceso:n.proc,'Categoría 6M':l,Causa:c.t,'Causa raíz':c.r?'Sí':'No'}))));
+ const wb=X.utils.book_new();[[s1,'No conformidades'],[s2,'Acciones'],[s3,'Verificaciones'],[s4,'Causas Ishikawa']].forEach(([d,nm])=>{const ws=X.utils.json_to_sheet(d.length?d:[{'Sin datos':''}]);ws['!cols']=Object.keys(d[0]||{a:1}).map(k=>({wch:Math.min(50,Math.max(10,k.length+2,...d.slice(0,200).map(r=>String(r[k]??'').length)))}));X.utils.book_append_sheet(wb,ws,nm)});
+ const out=X.write(wb,{bookType:'xlsx',type:'array'});if(await save(`No_Conformidades_${today()}.xlsx`,new Blob([out],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}),'')){logAcc('Exportación de NC a Excel',`${a.length} fichas`);toast('Excel generado')}};
+
+/* ---------- PDF de la ficha (tamaño carta) ---------- */
+function ncPriv(){return`Aviso de privacidad (Ley N° 19.628 y Ley N° 21.719, en lo que corresponda según su entrada en vigencia). Responsable: ${privOwner()}. Finalidad: registrar y gestionar las no conformidades del Sistema de Gestión de Calidad, el análisis de sus causas, las acciones correctivas y la verificación de su eficacia (ISO 9001:2015, cláusula 10.2). Datos tratados: nombre y cargo de quienes detectan, son responsables o verifican cada no conformidad y acción; fotografías de evidencia. Conservación: ${retY()} años desde la detección. Puede ejercer sus derechos escribiendo a ${privContact()}.`}
+async function pdfNC(n,btn){if(n.hold){toast('La ficha tiene el tratamiento bloqueado: no se puede exportar');return}if(btn)btn.disabled=true;
+ $('#pvT').textContent='Vista previa · '+n.cod;$('#pvS').textContent=trunc(n.desc,80);$('#pvI').textContent='';$('#pvD').disabled=true;$('#pvB').innerHTML='<div class="empty"><i class="fa-solid fa-spinner fa-spin"></i>Generando el PDF…</div>';$('#pv').hidden=false;
+ try{await pdfLibs()}catch(e){$('#pvB').innerHTML='<div class="empty">No se pudo cargar el generador de PDF. Revise la conexión e intente de nuevo.</div>';if(btn)btn.disabled=false;return}
+ try{const fotos=n.nf?await getFotos(n.id):[];const{jsPDF}=window.jspdf,doc=new jsPDF({unit:'pt',format:'letter',compress:true});
+ const W=612,H=792,M=36,NAV=[11,46,61],OR=[242,169,59],MU=[85,112,121],LN=[203,218,221];let y;const s=stage(n);
+ const logo=BR.logo||(typeof GCC!='undefined'?GCC:''),fmt=d=>d&&d.startsWith('data:image/png')?'PNG':'JPEG';
+ doc.setFillColor(...NAV).rect(0,0,W,80,'F');doc.setFillColor(...OR).rect(0,80,W,3,'F');let tx=M;
+ if(logo){try{const p=doc.getImageProperties(logo),bh=46,bw=Math.min(110,bh*p.width/p.height);doc.setFillColor(255,255,255).roundedRect(M,17,bw+10,bh,5,5,'F');doc.addImage(logo,fmt(logo),M+5,20,bw,bh-6);tx=M+bw+22}catch(e){}}
+ doc.setTextColor(255,255,255).setFont('helvetica','bold').setFontSize(13.5).text('INFORME DE NO CONFORMIDAD',tx,34).text('Y ACCIÓN CORRECTIVA',tx,50);
+ doc.setFont('helvetica','normal').setFontSize(8).setTextColor(227,240,241).text((BR.empresa?BR.empresa+'  ·  ':'')+'ISO 9001:2015, cláusula 10.2',tx,64);
+ const mx=W-M;doc.setFont('helvetica','bold').setFontSize(11).setTextColor(255,255,255).text(n.cod||'-',mx,30,{align:'right'});doc.setFont('helvetica','normal').setFontSize(8).setTextColor(227,240,241).text('Detección: '+fD(n.fec),mx,44,{align:'right'}).text('Etapa: '+STG[s][0],mx,56,{align:'right'});if(BR.ncCod)doc.text('Formato '+BR.ncCod+(BR.ncVer?' · Versión '+BR.ncVer:''),mx,68,{align:'right'});
+ y=98;const ens=h=>{if(y+h>H-M-14){doc.addPage();y=M}};
+ const sec=(k,t,iso)=>{ens(44);doc.setFillColor(...NAV).roundedRect(M,y,W-2*M,17,3,3,'F');doc.setFillColor(...OR).rect(M+1,y+15.4,W-2*M-2,1.6,'F');doc.setFillColor(14,124,134).roundedRect(M+5,y+3,11,11,2,2,'F');doc.setTextColor(255,255,255).setFont('helvetica','bold').setFontSize(7.5).text(String(k),M+10.5,y+10.8,{align:'center'});doc.setFontSize(8).text(t.toUpperCase(),M+22,y+11.2);if(iso)doc.setFont('helvetica','normal').setFontSize(7).setTextColor(247,200,120).text(iso,W-M-6,y+11.2,{align:'right'});y+=21};
+ const TB={theme:'grid',margin:{left:M,right:M,top:M,bottom:M+14},styles:{font:'helvetica',fontSize:8,cellPadding:3.2,lineColor:LN,lineWidth:.5,textColor:[11,46,61],overflow:'linebreak',valign:'middle'},headStyles:{fillColor:[231,239,240],textColor:[85,112,121],fontStyle:'bold',fontSize:7.4}};
+ const at=o=>{doc.autoTable({...TB,...o,startY:y,styles:{...TB.styles,...(o.styles||{})}});y=doc.lastAutoTable.finalY+12};
+ const L=t=>({content:t,styles:{fillColor:[242,246,246],textColor:MU,fontStyle:'bold',cellWidth:92}});
+ sec(1,'Identificación');
+ at({body:[[L('Origen'),n.ori||'-',L('Clasificación'),tipoN(n.tipo)],[L('Proceso'),n.proc||'-',L('Referencia'),n.ref||'-'],[L('Cliente'),n.cli||'-',L('Centro'),n.ins||'-'],[L('Detectado por'),n.det||'-',L('Responsable NC'),n.resp||'-']]});
+ sec(2,'Descripción de la no conformidad');at({body:[[L('Qué ocurrió'),n.desc||'-'],[L('Requisito incumplido'),n.req||'-']]});
+ sec(3,'Corrección inmediata','10.2.1 a');const co=n.corr||{};at({body:[[L('Acción'),co.a||'Sin corrección registrada'],[L('Responsable / fecha'),(co.r||'-')+'  ·  '+fD(co.f)]]});
+ sec(4,'Análisis de causa','10.2.1 b');
+ if(n.met!='ISH'&&(n.why||[]).some(x=>String(x).trim()))at({head:[['#','5 porqués: ¿por qué?']],body:[['P',n.desc||'-'],...n.why.map((x,i)=>[String(i+1),x||'-']).filter((r,i)=>String(n.why[i]).trim())],columnStyles:{0:{cellWidth:22,halign:'center',fontStyle:'bold'}},didParseCell:d=>{if(d.section=='body'&&d.row.index==0){d.cell.styles.fillColor=[231,239,240];d.cell.styles.fontStyle='bold'}}});
+ if(n.met!='5P'&&M6.some(([k])=>(n.ish&&n.ish[k]||[]).some(c=>c.t))){const g=fishGeo(n),sc=(W-2*M)/g.W,hh=g.H*sc;ens(hh+8);const ox=M,oy=y;doc.setDrawColor(...LN).setLineWidth(.5).roundedRect(M,y-2,W-2*M,hh+4,4,4);
+  g.L.forEach(([a,b,c,d,w,col])=>{doc.setDrawColor(...hex(FC[col])).setLineWidth(w*sc*1.1).line(ox+a*sc,oy+b*sc,ox+c*sc,oy+d*sc)});
+  g.T.forEach(t=>{doc.setFont('helvetica',t.b?'bold':'normal').setFontSize(t.s*sc*1.05).setTextColor(...hex(FC[t.c])).text(t.t,ox+t.x*sc,oy+t.y*sc,{align:t.a=='middle'?'center':'left'})});
+  const b=g.box;doc.setFillColor(...NAV).roundedRect(ox+b.x*sc,oy+b.y*sc,b.w*sc,b.h*sc,4,4,'F');doc.setFillColor(...OR).rect(ox+b.x*sc,oy+(b.y+b.h-4)*sc,b.w*sc,4*sc,'F');
+  doc.setFont('helvetica','bold').setFontSize(7.2).setTextColor(255,255,255);const lh=14*sc,y0=oy+(b.y+b.h/2)*sc-(b.lines.length-1)*lh/2+2;b.lines.forEach((l,i)=>doc.text(l,ox+(b.x+b.w/2)*sc,y0+i*lh,{align:'center'}));
+  y+=hh+12;doc.setFont('helvetica','italic').setFontSize(6.8).setTextColor(...MU).text('En rojo: causas identificadas como raíz.',M,y-4)}
+ ens(30);at({body:[[{content:'CAUSA RAÍZ',styles:{fillColor:[248,197,193],textColor:[140,26,18],fontStyle:'bold',cellWidth:92}},{content:n.causa||'Pendiente de análisis',styles:{fontStyle:'bold'}}],[L('NC similares y alcance'),n.sim||'-']]});
+ sec(5,'Plan de acción','10.2.1 c');const ac=n.acc||[];
+ if(ac.length)at({head:[['Ciclo','Tipo','Acción','Responsable','Compromiso','Estado','Implementación']],body:ac.map(a=>[String((a.c||0)+1),a.t,a.a+(a.ev?'\nEvidencia: '+a.ev:''),a.r||'-',fD(a.f),a.st,a.fi?fD(a.fi):'-']),columnStyles:{0:{cellWidth:30,halign:'center'},1:{cellWidth:56},3:{cellWidth:80},4:{cellWidth:56},5:{cellWidth:58},6:{cellWidth:62}},didParseCell:d=>{if(d.section=='body'){const a=ac[d.row.index];if((a.c||0)<cyc(n))d.cell.styles.textColor=MU;else if(d.column.index==5&&aLate(a)){d.cell.styles.textColor=[140,26,18];d.cell.styles.fillColor=[248,197,193]}}}});else at({body:[['Sin acciones registradas.']]});
+ sec(6,'Verificación de eficacia','10.2.1 d · e · f');const v=n.ver||{};
+ const vb=[...(n.vh||[]).map(h=>[String((h.cic||0)+1),fD(h.fv),h.vr||'-',h.crit||'-',h.com||'-','No eficaz']),[String(cyc(n)+1),v.fv?fD(v.fv):'Programada '+fD(verDue(n)),v.vr||'-',v.crit||'-',v.com||'-',v.res||'Pendiente']];
+ at({head:[['Ciclo','Fecha','Verificador','Criterio','Resultado observado','Resultado']],body:vb,columnStyles:{0:{cellWidth:30,halign:'center'},1:{cellWidth:62},2:{cellWidth:72},5:{cellWidth:56,fontStyle:'bold'}},didParseCell:d=>{if(d.section=='body'&&d.column.index==5){const t=d.cell.raw;d.cell.styles.textColor=t=='Eficaz'?[20,96,58]:t=='No eficaz'?[140,26,18]:MU}}});
+ at({body:[[L('Riesgos y oportunidades'),n.rie?'Actualizados':'Sin actualización registrada'],[L('Cambios en el SGC'),n.sgc?(n.sgcd||'Sí'):'No']]});
+ let k=7;if(fotos.length){sec(k++,'Evidencia fotográfica');const cw=(W-2*M-16)/3,ch=cw*.72;fotos.forEach((f,i)=>{const col=i%3;if(col==0)ens(ch+24);const x=M+col*(cw+8);try{const p=doc.getImageProperties(f.data),s2=Math.min(cw/p.width,ch/p.height),iw=p.width*s2,ih=p.height*s2;doc.setDrawColor(...LN).rect(x,y,cw,ch);doc.addImage(f.data,'JPEG',x+(cw-iw)/2,y+(ch-ih)/2,iw,ih)}catch(e){}doc.setFont('helvetica','normal').setFontSize(7).setTextColor(...MU).text(doc.splitTextToSize((i+1)+'. '+(f.cap||'Sin descripción'),cw).slice(0,2),x,y+ch+9);if(col==2||i==fotos.length-1)y+=ch+26})}
+ sec(k++,s=='ce'?'Cierre':'Revisión');ens(80);const sw=(W-2*M-30)/2;
+ [[n.resp,'Responsable de la no conformidad'],[s=='ce'?(v.vr||''):'','Verificación y cierre (Calidad)']].forEach(([nm,rol],i)=>{const x=M+i*(sw+30);doc.setDrawColor(...NAV).line(x,y+44,x+sw,y+44);doc.setFont('helvetica','bold').setFontSize(8).setTextColor(...NAV).text(nm||' ',x+sw/2,y+55,{align:'center'});doc.setFont('helvetica','normal').setFontSize(7).setTextColor(...MU).text(rol+(i==1&&s=='ce'?' · '+fD(n.cierre):''),x+sw/2,y+65,{align:'center'})});y+=78;
+ if(n.anul){ens(20);doc.setFont('helvetica','bold').setFontSize(9).setTextColor(140,26,18).text('ANULADA el '+fD(n.anul.at)+': '+(n.anul.m||''),M,y);y+=16}
+ {const t2=doc.splitTextToSize(ncPriv(),W-2*M),lh=7.4;ens(t2.length*lh+12);doc.setDrawColor(...LN).line(M,y,W-M,y);doc.setFont('helvetica','normal').setFontSize(6.2).setTextColor(...MU).text(t2,M,y+9)}
+ const tp=doc.getNumberOfPages();for(let p=1;p<=tp;p++){doc.setPage(p);doc.setDrawColor(...LN).line(M,H-28,W-M,H-28);doc.setFont('helvetica','normal').setFontSize(7).setTextColor(...MU).text(`${n.cod}  ·  ${trunc(n.proc,40)}${n.cli?' · '+trunc(n.cli,30):''}`,M,H-18).text(`Página ${p} de ${tp}  ·  Generado ${fDT(new Date().toISOString())}`,W-M,H-18,{align:'right'})}
+ const pp=pdfPreview({folio:n.cod,cli:n.cli||''},doc.output('blob'),tp);if(PV){PV.name=n.cod+'.pdf';PV.log=['PDF de no conformidad descargado',n.cod];PV.msg='PDF de '+n.cod+' descargado'}await pp}catch(e){console.error(e);toast('No se pudo generar el PDF');$('#pv').hidden=true}
+ if(btn)btn.disabled=false}
+
+/* ---------- Ejemplo ---------- */
+function fakePhoto(t,sub,a,b){const c=document.createElement('canvas');c.width=960;c.height=720;const x=c.getContext('2d');const g=x.createLinearGradient(0,0,960,720);g.addColorStop(0,a);g.addColorStop(1,b);x.fillStyle=g;x.fillRect(0,0,960,720);
+ x.fillStyle='#ffffff22';for(let i=0;i<8;i++)x.fillRect(0,90*i,960,2);x.fillStyle='#0B2E3Dcc';x.fillRect(0,560,960,160);x.fillStyle='#F2A93B';x.fillRect(0,556,960,6);x.fillStyle='#fff';x.font='600 44px "Source Sans 3",sans-serif';x.fillText(t,40,630);x.font='28px "Source Sans 3",sans-serif';x.fillStyle='#E3F0F1';x.fillText(sub,40,680);return c.toDataURL('image/jpeg',.7)}
+function exampleData(){const c=blank(),d=n=>addD(today(),n);
+ Object.assign(c,{ex:1,fec:d(-12),ori:'Inspección de servicio',tipo:'Mayor',proc:procs()[0],cli:'Clínica Los Aromos (ejemplo)',ins:'Edificio Torre A',ref:'Acta SUP-1006 · reclamo por correo N° 118',det:'Supervisora de turno mañana',resp:'Supervisora de turno mañana',
+  desc:'Baños públicos del piso 2 sin jabón ni papel higiénico en tres visitas de la misma semana. El cliente presentó un reclamo formal.',req:'Contrato de servicio, anexo técnico: reposición de insumos tres veces por turno · ISO 9001 8.5.1',
+  corr:{a:'Reposición inmediata de insumos en el piso 2 y revisión de los baños de los demás pisos',r:'Supervisora de turno mañana',f:d(-12)},met:'AMB',
+  why:['Los dispensadores quedaron vacíos durante el turno','No se hizo la reposición de media mañana en el piso 2','El auxiliar asignado no conocía la frecuencia de reposición de ese piso','El programa de trabajo no indica frecuencias por piso y el auxiliar es nuevo','La inducción de ingreso no incluye el programa de trabajo del centro'],
+  ish:{MO:[{t:'Auxiliar nuevo sin inducción del programa',r:true},{t:'Turno con un auxiliar menos por licencia',r:false}],ME:[{t:'Programa sin frecuencias de reposición por piso',r:true},{t:'Sin registro de control de reposición',r:false}],MA:[{t:'Stock de jabón insuficiente el lunes',r:false}],MQ:[{t:'Dispensadores sin visor de nivel',r:false}],MD:[{t:'Alta afluencia en horario de visitas',r:false}],MI:[{t:'Inspección del supervisor solo semanal',r:false}]},
+  causa:'El programa de trabajo no define frecuencias de reposición por piso ni un registro de control, y la inducción de ingreso no incluye el programa de trabajo del centro.',
+  sim:'Revisar los otros 3 centros del mismo cliente y todos los centros con baños de alto tránsito: se extiende el nuevo registro de reposición a esos centros.',
+  acc:[{id:uid(),t:'Corrección',a:'Reponer insumos y dejar stock de seguridad en el carro del piso 2',r:'Supervisora de turno mañana',f:d(-11),st:'Implementada',fi:d(-11),ev:'Foto del carro abastecido',c:0},
+   {id:uid(),t:'Correctiva',a:'Actualizar el programa de trabajo del centro con frecuencias de reposición por piso y horario',r:'Jefe de operaciones',f:d(-4),st:'Implementada',fi:d(-5),ev:'Programa v2 firmado por el cliente',c:0},
+   {id:uid(),t:'Correctiva',a:'Implementar registro de control de reposición en cada baño, revisado por la supervisora',r:'Supervisora de turno mañana',f:d(-2),st:'En curso',fi:'',ev:'',c:0},
+   {id:uid(),t:'Correctiva',a:'Incluir el programa de trabajo del centro en la inducción de ingreso de auxiliares',r:'Encargada de RR.HH.',f:d(5),st:'Pendiente',fi:'',ev:'',c:0}],
+  ver:{vr:'Jefe de Calidad',crit:'Cero reclamos por insumos y 4 inspecciones consecutivas sin hallazgos en servicios higiénicos durante 30 días'}});
+ c.fotos=[{data:fakePhoto('Foto de ejemplo','Dispensador de jabón vacío · baño piso 2','#64748b','#334155'),cap:'Dispensador de jabón vacío, baño público piso 2'}];return c}
+$('#nEx').onclick=()=>{const doIt=()=>{loadForm(exampleData());dirty=true;go('nced');toast('Ejemplo cargado: no se guarda hasta que pulse Guardar')};if(CUR&&dirty)ask('Cargar ejemplo','La ficha abierta tiene cambios sin guardar. ¿Reemplazarla por el ejemplo?',doIt,'Cargar ejemplo',true);else doIt()};
+addEventListener('beforeunload',()=>{if(dirty&&CUR){readForm();lsSet(LKN.d,{t:new Date().toISOString(),c:CUR})}});
+
+/* ---------- Configuración ---------- */
+function ncCfgRender(){const ad=Cl.admin;[['#ncCod','ncCod'],['#ncVer','ncVer'],['#ncAn','dAn'],['#ncVe','dVer'],['#ncSo','dSoon']].forEach(([s,k])=>{const e=$(s);if(!e)return;if(document.activeElement!=e)e.value=BR[k]??'';e.disabled=!ad});
+ const p=$('#ncPro');if(p){if(document.activeElement!=p)p.value=procs().join('\n');p.disabled=!ad}}
+$('#ncPar').onclick=()=>{if(!ready())return;const chk=[['#ncAn',1,90],['#ncVe',1,365],['#ncSo',1,60]];for(const[s,a,b]of chk){const v=$(s).value;if(v&&(+v<a||+v>b)){$(s).classList.add('bad');toast(`Ingrese un valor entre ${a} y ${b}`);return}$(s).classList.remove('bad')}
+ setBrand({...BR,ncCod:$('#ncCod').value.trim(),ncVer:$('#ncVer').value.trim(),dAn:$('#ncAn').value?+$('#ncAn').value:'',dVer:$('#ncVe').value?+$('#ncVe').value:'',dSoon:$('#ncSo').value?+$('#ncSo').value:''});ncRefresh();if(CUR){headUpd();verRender();$('#nCod').textContent=fmtCod()}toast('Formato y plazos de no conformidades guardados')};
+$('#ncProS').onclick=()=>{if(!ready())return;const l=uniq($('#ncPro').value.split('\n').map(x=>x.trim()));if(!l.length){toast('Ingrese al menos un proceso');return}setBrand({...BR,procs:l});lists();if(CUR)opts('#n_proc',procs(),'Seleccione…',$('#n_proc').value);toast('Procesos guardados')};
+
+/* ---------- API para el resto de la app ---------- */
+window.NCM={init:ncInit,refresh:ncRefresh,fromActa,ncFor,pendFrom,cpGo,cfgRender:ncCfgRender,openNC,stage,isOpen,
+ lateCount:()=>N.flatMap(pend).filter(x=>x.late).length,openCount:()=>N.filter(isOpen).length,all:()=>N,getFotos,putFotos,
+ restore:(arr,fotos)=>{let k=0;(arr||[]).forEach(n=>{if(n&&n.id&&!N.some(x=>x.id==n.id)){put(n);if(fotos&&fotos[n.id])putFotos(n.id,fotos[n.id],0);k++}});ncRefresh();return k},
+ onView:v=>{if(v=='comp')cpGo(CP);if(v=='cfg')ncCfgRender()}};
+ncInit(Cl.mode=='cloud'?Cl.db:null);
+})();
+</script>
+
 
 
 </body></html>

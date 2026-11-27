@@ -61,6 +61,13 @@ service cloud.firestore {
       allow delete: if isAdmin() || (isUser() && resource.data.by == request.auth.uid);
     }
 
+    // No conformidades (ISO 9001, 10.2): se crean al finalizar actas con puntos No cumple; las elimina solo el administrador
+    match /nc/{id} {
+      allow read, create, update: if isUser();
+      allow delete: if isAdmin();
+    }
+    match /ncfotos/{id} { allow read, write: if isUser(); }
+
     // Ley 21.719: solicitudes de derechos y brechas (gestión del administrador)
     match /solicitudes/{id} { allow create: if isUser(); allow read, update, delete: if isAdmin(); }
     match /brechas/{id}     { allow create: if isUser(); allow read, update, delete: if isAdmin(); }
